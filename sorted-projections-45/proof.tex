@@ -1,0 +1,253 @@
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Gr}{\operatorname{Gr}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\Fix}{\operatorname{Fix}}
+\newcommand{\Sig}{\Sigma}
+\title{Sorted projections of four and five points\\[3pt]\large Candidate sharp generic thresholds in dimension $k\ge3$}
+\author{}\date{}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\maketitle
+\vspace{-3em}
+\begin{abstract}
+A direction list is chosen before either input is known. We propose that $3k-2$ generic directions distinguish every multiset of four or five points in $\mathbb R^k$, including repeated points. The matching lower bound is known. We stratify permutation matchings by the dimension of a linear image and the rank of a quadratic form. For five points in dimension three the argument requires an exhaustive modular rank certificate.
+\end{abstract}
+\noindent\textit{Status.} AI-assisted technical note. Internal checks only. No external peer review, formal certification or priority claim.
+
+\section{Results and attribution}
+For a list $D=(d_1,\ldots,d_m)$ of nonzero directions in $\R^k$, the report of a multiset $Z$ is the list of the sorted scalar projections $\{\!\{\langle d_i,z\rangle:z\in Z\}\!\}$, one multiset for each $i$. The labels of directions are known. No matching of the points between directions is given. Write $m_k(n)$ for the least length of a list separating all multisets of size $n$, including repetitions.
+
+\begin{theorem}[Main candidate]\label{th}
+For each integer $k\ge3$,
+\[
+ m_k(4)=m_k(5)=3k-2.
+\]
+Almost every list of this length separates all inputs of each size simultaneously.
+\end{theorem}
+Generic here means outside a Lebesgue null set of lists. Since rescaling each direction by a nonzero factor preserves separation, the same conclusion holds on products of unit spheres by polar coordinates. A fixed pair of inputs having almost surely distinct reports would give a weaker quantifier.
+
+\paragraph{Relation to prior work.}
+Dym et al.\ \cite[Theorems 4--5 and Table 2]{Dym} use $(n,d,D)$ for size, dimension and number of directions. With $d=k$, their full-spark sufficient bound $D\ge n(k-1)+1$ gives $4k-3$ and $5k-4$. Their obstruction applies whenever $\lceil D/(k-1)\rceil\le\log_2 n+1$. Thus both sizes fail for every list of length $3k-3$. The proposed improvement concerns the generic upper bound. We do not assert success for every full-spark list at the new length.
+
+Lester and S{\o}rensen \cite[Remark 3.1]{LS} report $m_2(4)=4$ and $m_2(5)=5$, so the dimension restriction matters. Their fourth question in Section~7 concerns triples. Earlier public candidate proofs give $2k$ generic directions for triples \cite{A13} and $2k+1$ generic moment-curve nodes for triples when $k\ge3$ \cite{A3}. See also the earlier outline \cite{omega}. We claim no triple result and use only the elementary sufficient bound for triples.
+
+The four- and five-point lower bounds follow from the known cube construction \cite[Theorem 5]{Dym}, \cite[Lemma 2.5]{LS}. Split $3(k-1)$ directions into three blocks of $k-1$. For each take a nonzero perpendicular vector, scaling successively to make the eight subset sums distinct by avoiding finitely many lengths. Toggling the corresponding vector pairs even and odd subset sums with identical projections throughout that block. This gives a four-against-four collision. Appending the same point to both sides gives size five. Shorter lists can be extended.
+
+\section{Common matching model}
+A list is full spark when every $k$ directions are independent. This holds generically by the finitely many determinant tests. Equal reports give equal centroids by summing projections and using spanning. Subtract the common centroid. With $V=\mathbf1^\perp\subset\R^n$, represent the two centered point arrays by $X,Y:\R^k\to V$, whose rows give the linear projection functions. For each direction choose a permutation matrix $g_i$ with $Xd_i=g_iYd_i$. Ties may be matched arbitrarily. Each fixed sequence is treated separately, and the finite union of exceptional sets is discarded before any points are specified. We call a permutation a label and count its occurrences with multiplicity.
+
+If a row match occurs at least $k$ times, full spark gives a common point. Deleting a copy on each side preserves equality of reports. More generally, $n(k-1)+1$ full-spark directions suffice at size $n$ by fixing a row, finding a partner at least $k$ times and repeating after deletion \cite[Lemma 2.6]{LS}.
+
+\section{Incidence and quadratic restrictions}
+For unrestricted quadruples take $k\ge3$, and for unrestricted quintuples take $k\ge4$ in this analytic argument. Put $m=3k-2$ and $q=k-1$. We assume no common point after treating the smaller sizes. The three-dimensional five-point case is handled in Section~\ref{cert}.
+
+Put $b=n-1$, $W=V\oplus V$, $T=(X,Y)$, $U=\im T$, $s=\dim U$ and
+\[
+ B_g(x,y)=x-gy,\qquad L_g=\ker B_g,\qquad
+ K_g=U\cap L_g,\qquad r_g=s-\dim K_g.
+\]
+Thus $Td_i\in K_{g_i}$ and $r_g\ge1$. On $W$ use $Q(x,y)=\|x\|^2-\|y\|^2$ and its polar form $\langle x,x'\rangle-\langle y,y'\rangle$. Each $L_g$ is totally isotropic, meaning $Q$ vanishes identically there. All references to a rank occurring below concern labels actually used.
+
+\paragraph{Two capacity bounds.}
+For any fixed output row and input row, all labels matching that pair have combined frequency at most $q$. Otherwise full spark identifies a common point. Likewise for any proper subspace $H<U$, at most $q$ indices have $Td_i\in H$, since $T^{-1}H$ is proper. This includes zero images. In particular repeated labels giving the same $K_g$ share its capacity. If $K_g+K_h=U$, the two labels cannot agree on any row match, as that linear equality would hold throughout $U$. Thus $g^{-1}h$ is a derangement. We use
+\[
+ \dim(L_g\cap L_h)=\dim\Fix(g^{-1}h)|_V
+ =\#\{\text{cycles of }g^{-1}h\}-1,
+\]
+where fixed points count as cycles. Indeed the fixed vectors are constant on cycles, with one zero-sum equation. In $S_5$ a derangement is a five-cycle or has type $(2,3)$, giving dimensions zero and one respectively.
+
+\begin{lemma}[Incidence bound]\label{inc}
+Fix a label sequence. On a semialgebraic stratum with fixed ranks, suppose the possible image spaces $U$ have dimension at most $p$. The corresponding direction lists form a null set if
+\[
+ \Sig:=\sum_{i=1}^m r_{g_i}\ \ge\ ks+p. \tag{1}
+\]
+\end{lemma}
+\begin{proof}
+For a fixed $U$, surjections onto it have $ks$ parameters. Normalize $T$ to unit Frobenius norm by common rescaling. This leaves $ks-1$ parameters. Each $d_i$ lies in a space of dimension $k-r_{g_i}$. Hence incidence dimension is at most $p+ks-1+mk-\Sig$, at most $mk-1$ even at equality in (1). We use the standard semialgebraic dimension rules from cell decomposition: a family has dimension at most base dimension plus maximum fiber dimension, projection does not increase dimension, and sets of dimension below the ambient dimension are null. All incidence conditions here are polynomial or rank conditions in finitely many charts. The choices of labels, ranks and index subsets give only finitely many strata. Their null projections may be discarded simultaneously.
+\end{proof}
+
+\paragraph{Counting subspaces.}
+We use $\dim\Gr(a,b)=a(b-a)$ from graph charts. Containing a fixed $j$-space replaces $(a,b)$ by $(a-j,b-j)$ in the quotient. In a space of signature $(b,b)$, totally isotropic $a$-spaces have dimension
+\[
+ a(2b-a)-a(a+1)/2.
+\]
+Indeed each is the graph of an isometry between two $a$-planes in $\R^b$, giving $2a(b-a)+a(a-1)/2$ parameters. Both coordinate projections are injective. For a fixed isotropic $j$-space $H$, isotropic extensions correspond to isotropic subspaces of $H^\perp/H$ of signature $(b-j,b-j)$, as is seen by choosing orthonormal bases on the two projections of $H$ which correspond under the isometry. For a degenerate form of rank $r$, a totally isotropic space projects modulo the radical to dimension at most $\lfloor r/2\rfloor$.
+
+\begin{lemma}[Quadratics and small images]\label{quad}
+Generically $Q|_U$ is zero or has rank at least four. For $k=3,4$ it is zero. Images of dimension at most two give no collision without common points.
+\end{lemma}
+\begin{proof}
+All $d_i$ annihilate the homogeneous quadratic $Q\circ T$, whose rank equals that of $Q|_U$ by surjectivity. Quadratics of rank $j$ have $j(k-j)+j(j+1)/2$ parameters by choosing their radical and a form on the quotient. For $1\le j\le3$ this is at most $3k-3$. Removing scale and allowing $m$ directions on the zero set gives dimension at most $3k-4+m(k-1)<mk$. This is the same count in every $k\ge4$. For $k=3$ the rank bound already forces zero. For $k=4$, ten evaluations determine every quadratic generically, witnessed by the four basis vectors and six pair sums.
+
+The case $s=0$ gives common points. For $s=1$ all direction images would vanish. For $s=2$ the $n$ functionals $x_1-y_j$ are nonzero on $U$ by the no-common-point assumption. Their kernel lines cover the images. Forget the embedding of $U$. A surjection to $\R^2$ would map the directions into at most $n$ lines. Pad to $n$ distinct lines, send three to the axes and diagonal by a linear change of basis, and absorb this change into the surjection. Its norm can be set to one. For each assignment to lines we thus have at most
+\[
+ (2k-1)+(n-3)+m(k-1)<mk
+\]
+parameters, since $n=4,k\ge3$ or $n=5,k\ge4$. This includes images at zero.
+\end{proof}
+
+\section{Quadruples in unrestricted directions}\label{four}
+We prove the quadruple assertion independently of the sharp triple result. Three or fewer points are separated by full spark: fix one point and use the pigeonhole principle over its at most three partners, since $m>3q$. Remove the common point with one copy on each side and repeat. This is also the argument of \cite[Lemma 2.6]{LS}.
+
+Take $n=4$, so $b=3$. By Lemma~\ref{quad} only $s\ge3$ remains. For $s=3$, $U$ is the graph of $R\in O(3)$. With at most one distinct rank-one label, $p\le3$ and $\Sig\ge2m-q\ge3k+3$. Otherwise normalize one such label to $I$ by permuting the first coordinates. Then $R$ is a reflection in a plane. Indeed an orthogonal map minus the identity has rank one precisely for a hyperplane reflection. Every other rank-one label $h$ has $h^{-1}R$ a reflection too. Their product $h$ is a nonidentity rotation whose axis lies in the reflecting plane of $R$ (the two fixed planes intersect in that axis). If $h$ is a three-cycle, the axis is generated by $e_j-\mathbf1/4$ for its fixed index $j$. Fixing this vector forces $(Ry)_j=y_j$ throughout $V$, impossible.
+
+The other possibilities are double transpositions with mutually perpendicular axes spanned by $(1,1,-1,-1),(1,-1,1,-1),(1,-1,-1,1)$. With just two rank-one labels the normal to the reflecting plane is perpendicular to one prescribed axis, so $p\le1$ and $\Sig\ge2m-2q\ge3k+1$. With three or more, the normal lies on the remaining axis. Thus $R=-D$ for the double transposition $D$ with that axis. The three known rank-one labels are precisely the identity and the other two double transpositions, and $p=0$. They cover at most $3q=m-1$ directions. Two or more remaining directions give $\Sig\ge m+2$. If there is just one, the three labels each saturate their four matches. They are disjoint as permutation matrices, so the last label is forced to be $D$. Its rank is three, again giving $\Sig\ge3k$.
+
+For $s\ge4$ we must have $k\ge5$, and $Q|_U$ is nonzero of rank at least four. For $s=4$ no isotropic three-space fits. If rank two occurs, choose a plane in the corresponding $L_g$ and extend to $U$, costing $2+4=6$ parameters. Then $\Sig\ge2m\ge4k+6$. Otherwise $p\le8$ and $\Sig=3m$. For $s=5$, rank two means $U$ contains $L_g$, giving $p\le2$. With mixed ranks $\Sig\ge2m+1\ge5k+2$. If all ranks are two, at least two different labels occur by capacity. Their graph spaces span at least four dimensions, giving $p\le1$ and $2m\ge5k+1$. With only rank three, $p\le5$ suffices. For $s=6$, $U=W$ and $\Sig=3m\ge6k$. This completes (1) for four points.
+
+For five points a common point can now be removed from both multisets, preserving equality of the remaining reports even in the presence of ties. For the next three sections we take $k\ge4$ and $n=5$, $b=4$ and assume there is no common point.
+
+\section{Five points with \texorpdfstring{$s=3$}{s=3}}
+Lemma~\ref{quad} makes $U$ totally isotropic. The full family has dimension 9. Without rank one, $\Sig\ge2m\ge3k+9$ for $k\ge5$. For $k=4$ with a rank-two occurrence, choose its kernel line inside its four-dimensional $L_g$ (three parameters). Isotropic extension requires choosing an isotropic two-plane in signature $(3,3)$ (five parameters). Thus $p\le8$ and $\Sig\ge20=3k+8$. With all ranks three, $3m\ge3k+9$ suffices. With just one distinct rank-one kernel plane, its labels together occur at most $q$ times. Choose the plane inside one $L_g$ and extend isotropically, costing $4+2=6$ parameters. Then $\Sig\ge2m-q\ge3k+6$ for $k\ge5$. For $k=4$, write $P=K_g$ for this plane. Choose an actual image outside $P$, possible by spanning, and let $D$ be its line in some $L_h$. Choosing $D$ costs three parameters. It is not in $L_g$, since $U\cap L_g=P$. As $L_g^\perp=L_g$, the space $L_g\cap D^\perp$ is three-dimensional. It contains $P$, so choosing $P$ costs only two more parameters. Since $U=P+D$, we have $p\le5$ and $\Sig\ge17=3k+5$.
+
+Two different kernel planes span $U$. Their intersection is a line, so their labels differ by type $(2,3)$. Three different planes are impossible because three permutations cannot have pairwise opposite parity. Normalize labels for the two planes to $I,h$ with $h=(12)(345)$. Write $\Fix(h)|_V=\R d$, $E=d^\perp\subset V$ and $D=\R(d,d)$. The planes are
+\[
+ D+\R(y,y),\qquad D+\R(hz,z),\qquad
+ [y],[z]\in\mathbb P(E).
+\]
+Their mutual orthogonality gives $y^\top(I-h)z=0$. Since $I-h$ is invertible on $E$, choosing the two lines costs at most $2+1=3$ parameters. Thus $\Sig\ge2m-2q=4k-2$ suffices for $k\ge5$.
+
+\paragraph{The saturated case $k=4$.}
+We need $\Sig\ge15$ with $p=3$. Failure requires six rank-one occurrences and four rank-two occurrences. Each plane then receives three images, counted by label assignment. This counts occurrences assigned to a plane even when several labels give the same plane. For any remaining label $c$, $K_c$ must be outside both planes: any further direction whose image is in either plane would violate the capacity of that plane. A rank-two kernel is a line, so it spans $U$ together with either plane. Hence $c$ is disjoint from both $I$ and $h$ in row matches. Fixing $d$ would preserve its two coordinate blocks and force agreement with $I$ or $h$ on the two-block. Hence $(I-c)d\ne0$, and one of $c,h^{-1}c$ is a five-cycle while the other has type $(2,3)$. Interchanging the two planes and renormalizing if needed, take $h^{-1}c$ to be a five-cycle.
+
+Modulo the line $\R(I-c)d$ in $V$, the maps on $E$ induced by $I-c$ and $h-c$ have ranks two and three respectively. Indeed each sends $d$ to the same nonzero vector, and before passage to the quotient they have ranks three and four. Denote the induced maps by $M_1,M_2$. Rank two on $U$ requires $M_1y,M_2z$ to be dependent. For $M_1y\ne0$, $[y]$ determines $[z]$ because $M_2$ is invertible. For $M_1y=0$ the line $[y]$ is fixed. Either way $p\le2$, giving $\Sig\ge14=3k+2$.
+
+\section{Five points with \texorpdfstring{$s=4$}{s=4}}
+\subsection{Totally isotropic \texorpdfstring{$U$}{U}}
+Here $U$ is the graph of $R\in O(4)$, with six parameters. Two different rank-one labels would give distinct hyperplanes with intersection of dimension two, contradicting the derangement bound. If the hyperplanes coincide, the relative permutation fixes a three-space and is a transposition, whereas two rank-one labels have the same determinant. Hence there is at most one rank-one label.
+
+\paragraph{No rank one.}
+For $k\ge5$, $\Sig\ge2m\ge4k+6$. For $k=4$ this still suffices if at least two occurrences have rank at least three. Otherwise at least nine have rank two, hence at least two labels $g,h$ are distinct. We claim $p\le4$.
+
+Normalize $g=I$. The rank-two locus of $R-I$ consists of rotations in a two-plane fixing its orthogonal complement, with a nonzero angle. It is parametrized by the connected real analytic manifold of oriented two-planes times $(0,2\pi)$, of dimension five (the oriented Grassmannian is a homogeneous space of $SO(4)$). Since $h^{-1}R$ is also such a rotation, $h$ is even. Its difference from $I$ has rank four or two. In the first case take a small nonzero plane rotation near $I$ to make $R-h$ invertible. In the second case rotate nontrivially on the fixed plane of $h$ and fix its orthogonal complement, also making $R-h$ invertible. Thus $\det(R-h)$ is a nonidentically zero analytic function on the connected parameter manifold. Its zero set has dimension at most four, by the identity theorem and semialgebraicity (equivalently use the punctured circle for the angle). Now $\Sig\ge20=4k+4$.
+
+\paragraph{One rank-one label.}
+Normalize it to $I$ and put $R=I-2nn^\top$ for a unit normal $n\in V$, using $n$ locally for this vector. No coordinate of $n$ vanishes, since otherwise that row is common. Write $a\le q$ for the frequency of $I$ and $j$ for the number of occurrences of rank at least three. Then $p\le3$ and
+\[
+ \Sig\ge2m-a+j.
+\]
+For $k\ge6$ this is at least $5k-3\ge4k+3$.
+
+For the two smaller dimensions, a rank-two label $h$ must be odd since $h^{-1}R$ is a plane rotation. Thus $h$ is a transposition, a four-cycle or of type $(2,3)$. In the last two cases $I-h$ has rank three. A rank drop under subtraction of $2nn^\top$ requires $n\in\im(I-h)$, since otherwise projection modulo $\R n$ still has rank three. A four-cycle forces a zero coordinate and is impossible. Type $(2,3)$ with two-block $\{a',b'\}$ forces $n_{a'}+n_{b'}=0$, reducing $p$ to at most two.
+
+For $k=5$ the only shortfall is $a=4,j=0$. No transposition may occur since it shares a match with $I$. Thus $p\le2$ and $\Sig\ge22=4k+2$.
+For $k=4$ it suffices that $j\ge a-1$. If $(a,j)=(2,0)$, at most one transposition occurrence is possible, since any two transpositions, including repetitions, share a fixed index in five letters. If $(a,j)=(3,1)$ no transposition occurs. In either case some rank-two label has type $(2,3)$, giving $p\le2$ and $\Sig\ge18$. Finally if $(a,j)=(3,0)$ all seven other labels have type $(2,3)$. Those using the same two-block have combined frequency at most three. Two different blocks impose independent zero-sum equations on $V$: their indicator vectors are independent modulo $\mathbf1$ since their union misses an index. Thus $p\le1$ and $\Sig\ge17$ as required.
+
+\subsection{Nonisotropic \texorpdfstring{$U$}{U}}
+By Lemma~\ref{quad}, $k\ge5$ and the restriction has rank four. No isotropic subspace has dimension above two. If no rank two occurs, $p\le16$ and $\Sig\ge3m\ge4k+16$. If rank-two planes span a proper subspace, at most $q$ indices use them. Choosing one inside $L_g$ and extending gives $p\le4+8=12$ and $\Sig\ge3m-q\ge4k+12$.
+
+Otherwise two rank-two planes $A=K_g,B=K_h$ are complementary. Indeed if two distinct planes meet in a line $D$, both lie in $D^\perp$ inside $U$. Any plane meeting both either contains $D$ or is spanned by two lines in their sum. In either case it too lies in $D^\perp$. Thus pairwise intersection would preclude spanning. Choosing $A,B$ costs at most eight parameters, enough since $2m\ge4k+8$ for $k\ge6$.
+
+\paragraph{The borderline $k=5$.}
+If two or more occurrences have rank above two, $\Sig\ge28$ suffices. Otherwise at least twelve have rank two. We show $p\le6$. Normalize $g=I$. The label $h$ is a derangement. For any additional rank-two label $c\ne I,h$, let $C=K_c$.
+
+If $C=A$ or $B$, that plane lies in an intersection of two distinct graph spaces of dimension at most three. Choosing it costs at most two parameters instead of four. If $C$ misses both planes except at zero, then $I,c$ and $h,c$ are disjoint pairs of matches. Moreover $B_c(A)=B_c(B)$ is a plane. Fixing $A$ restricts $B$ to a space of dimension at most three in $L_h$, since $B_c|_{L_h}$ has rank at least three. Again $p\le6$.
+
+Otherwise $C$ meets both in lines. Indeed the pairing between complementary isotropic planes $A,B$ is perfect. If $C$ contains a line $\R a$ of $A$ and another vector $a'+b$ with $0\ne b\in B$, isotropy makes both $a,a'$ perpendicular to $b$, hence proportional, so $b\in C$. Write $t_1=\dim(L_I\cap L_c)$ and $t_2=\dim(L_h\cap L_c)$. Choosing a plane in a four-space meeting a fixed $t$-space costs at most $(t-1)+2$ by first choosing a line. Thus $p\le t_1+t_2+2$. This gives six unless the pair is $(3,2)$ or $(2,3)$, since two transpositions cannot multiply to a derangement on five letters.
+
+In these exceptional pairs one relative permutation is a transposition, the other has rank difference two and is even. Thus $h$ is odd, of type $(2,3)$. A transposition across its two cycles would merge them into a five-cycle. Hence every exceptional $c$ preserves the same two-block as $h$, whether the transposition is relative to $I$ or $h$. All such labels together with $I,h$ have combined frequency at most $2q=8$, since one row in that block has only two possible partners. This cannot account for twelve occurrences. Some additional label therefore yields $p\le6$, and $\Sig\ge26=4k+6$.
+
+\section{Five points with \texorpdfstring{$5\le s\le8$}{5 <= s <= 8}}
+\paragraph{The radical in dimension five.}
+Here $k\ge5$. By Lemma~\ref{quad} and the maximal isotropic dimension four of $W$, the rank on $U$ is four or five. No isotropic four-space fits, so $r_g\ge2$. If rank two occurs, a totally isotropic three-space exists, forcing rank four. Every such three-space contains the radical line $D$ of $U$, since its image in the nondegenerate four-dimensional quotient has dimension at most two.
+
+Write $D=\R(x,y)$. Each rank-two label satisfies $gy=x$. The vector $y$ is nonzero with zero sum. Its partition into equal values has either a singleton or two blocks of sizes two and three. A singleton forces one common match among the labels. In the other case one output in the two-block has only two possible partners. Hence at most $2q$ occurrences have rank two, giving
+\[
+ \Sig\ge3m-2q=7k-4.
+\]
+If two rank-two kernels meet in a line they span $U$, and the labels differ by a derangement. Their ambient graph spaces intersect exactly in that line, fixed by the labels. Choosing the two three-spaces through it costs $2+2=4$ parameters, enough since $7k-4\ge5k+4$.
+
+Otherwise every two distinct such kernels meet in dimension two. They are all in a fixed four-space or all contain a fixed plane. Indeed take two distinct members, their sum $H$ and intersection $J$. A third outside $H$ intersects each in a plane and must meet $H$ in exactly $J$. Any member inside $H$ meeting that third member in a plane must then contain $J$. A single distinct member is covered by the first case. In the first case the proper-subspace bound gives at most $q$ occurrences. In the second case project $J$ to the second copy of $V$, obtaining a plane fixed pointwise by every $g_0^{-1}g$ for these labels and a fixed one $g_0$. The generated permutation group has at least three orbits, since its fixed space on $V$ has dimension the number of orbits minus one. Some orbit is a singleton, giving a common row match and again at most $q$ occurrences. Choosing one three-space in $L_g$ and extending to $U$ costs $3+6=9$ parameters. Now $\Sig\ge3m-q=8k-5\ge5k+9$.
+
+With no rank two but some rank three, choose a plane in $L_g$ and extend, giving $p\le4+9=13$ and $\Sig\ge3m\ge5k+13$. With all ranks four, $p\le15$ and $4m\ge5k+15$.
+
+\paragraph{Dimension six.}
+Here $k\ge6$. If all ranks are at least three, $p\le12$ and $3m\ge6k+12$. Otherwise normalize a rank-two label to $I$. Then $U$ contains $L_I$ and has the form
+\[
+ U=L_I+(M,0),\qquad M\subset V,\quad \dim M=2,
+\]
+giving $p\le4$. No coordinate vanishes identically on $M$ since that would give a common point. Another rank-two label $h$ must satisfy $(I-h)V\subseteq M$, by applying $B_h$ to this sum. If the image has dimension two it is supported on at most four coordinates (a three-cycle or a double transposition), impossible. Thus $h$ is a transposition. Two distinct transpositions would span $M$ by their image lines, again supported on at most four coordinates. The identity and the possible single transposition share a match. Thus $\Sig\ge3m-q\ge6k+4$.
+
+\paragraph{Dimensions seven and eight.}
+For $s=7$, $k\ge7$, $p\le7$, and $\Sig\ge3m\ge7k+7$. For $s=8$ the image is fixed, and $\Sig=4m\ge8k$. This exhausts the analytic argument. The generic conditions for four and five points are intersected before cancellation. All counts apply to occurrences, including repeated labels, and to arbitrary choices of matchings at ties.
+
+\section{Seven directions in dimension three}\label{cert}
+Here we use a finite certificate. It also checks the four-point cancellation step independently. Index points and directions from zero in this section. Encode a matching by a bijection $a_j$ sending a row of $X$ to its partner row of $Y$, so
+\[
+ d_j\cdot x_i=d_j\cdot y_{a_j(i)}.
+\]
+This is the row-to-partner convention of the verifier. As before, if any pair is used at least three times, full spark yields a common point and we delete one copy from each side. For $n\le3$ some pair must reach three by pigeonhole. For $n=4,5$ call a sequence admissible if each pair is used at most twice. We check all admissible types, even those which might already give common points.
+
+\subsection{Completeness of the enumeration}
+Relabeling the two point lists acts by $a\mapsto \alpha a\beta$ with arbitrary permutations on each side. Permuting direction indices permits sorting the seven labels lexicographically. This operation permutes the variables of a generic direction list. It need not preserve success at a fixed numerical list.
+
+The smallest sorted list in each orbit starts with the identity, since any label can be sent there. For a label $a$ sent to identity, the possible transformations are exactly
+\[
+ b\longmapsto h a^{-1}b h^{-1},\qquad h\in S_n.
+\]
+Indeed $\alpha a\beta=I$ gives this form with $h=\beta^{-1}$. Thus comparing the sorted transforms for each distinct occurring $a$ and every $h$ suffices. Repeated copies of $a$ yield the same test.
+
+Every prefix of a lexicographically minimal sorted list is minimal in its own orbit. If a transform made the prefix strictly smaller, the first entries of the sorted transform of the whole list would be at most that smaller prefix, a contradiction. Pair counts can only increase on extension. Consequently the verifier can start at the identity, append labels in nondecreasing order allowing repetitions, and prune at the first capacity violation or nonminimal prefix. For $n=5$ this retains exactly one representative per orbit. For $n=3,4$ it omits the minimality test after fixing the initial identity, deliberately keeping redundant representatives.
+
+\subsection{Integer specialization and transfer to generic real lists}
+Use the first three coordinate directions, followed by the rows of
+\[
+ D=\begin{pmatrix}1&1&1\\1&7&29\\1&83&157\\1&373&997\end{pmatrix}.
+\]
+Fix joint translation by $y_{n-1}=0$. The first three equations per point eliminate $x_{i,t}=y_{a_t(i),t}$ for $0\le t<3$. The remaining equations, using all $n$ rows for each $0\le j<4$, are
+\[
+ \sum_{t=0}^2 D_{jt}
+ \big(y_{a_t(i),t}-y_{a_{j+3}(i),t}\big)=0 .
+\]
+The program tests this $4n$ by $3(n-1)$ matrix over $\mathbb F_{65521}$. The modulus is prime (trial division through 255 suffices). The inverse recurrence follows by writing the modulus as a multiple of the divisor plus its remainder. The initial entries have absolute value at most 997, and products in elimination are evaluated with 64-bit signed arithmetic. The largest possible product plus a residue is below $2^{33}$.
+
+Full column rank forces all translated points to be zero. Equivalently the \emph{original} linear system after fixing translation has full column rank $3(2n-1)$ at the specialization, since the eliminated block is an identity. Thus a maximal minor of that original system is a polynomial in the unrestricted directions with integer coefficients and nonzero residue at this specialization. It is nonzero over the reals. Undoing a representative's direction permutation yields a witness for any ordered sequence in its orbit. Relabeling points preserves the kernel modulo simultaneous translations, even if it changes which point fixes the translation.
+
+For each ordered sequence choose one such polynomial. Their finite product, together with the full-spark determinants, is nonzero. Outside its zero set all admissible sequences give only coincident translated points. Every other sequence permits cancellation, after which the same direction list is already covered at the smaller size. This completes the five-point part of Theorem~\ref{th} in dimension three. The argument does not certify that the displayed seven numerical directions work simultaneously for every ordering.
+
+\subsection{Reproduction record}
+The accompanying \texttt{check.cpp} implements the preceding test with the C++17 standard library. The entries count surviving prefixes after the tests specified above.
+\[
+\begin{array}{c|rrrrrrr|r}
+ &\multicolumn{7}{c|}{\text{prefix length}}&\\
+ n&1&2&3&4&5&6&7&\text{failures}\\ \hline
+ 3&1&6&14&15&8&2&0&0\\
+ 4&1&24&231&1064&2294&2163&831&0\\
+ 5&1&7&29&406&3205&16066&34835&0
+\end{array}
+\]
+The standard output matched \texttt{expected.txt} byte for byte. To repeat, leave assertions enabled and run
+\begin{verbatim}
+g++ -std=c++17 -O3 check.cpp -o check
+./check > actual.txt
+cmp expected.txt actual.txt
+\end{verbatim}
+Only the size-five computation is essential here. The analytic proof covers size four. No search over sample point configurations or numerical singular values enters the argument.
+
+\begin{thebibliography}{9}
+\bibitem{Dym} N. Dym, M. Wellershoff, E. Tsoukanis, D. Levy and R. Balan,
+\emph{Quantitative Bounds for Sorting-Based Permutation-Invariant Embeddings}.
+\href{https://arxiv.org/abs/2510.22186v3}{arXiv:2510.22186v3}, Theorems 4--5 and Section~4.
+\bibitem{LS} C. G. Lester and R. H. S{\o}rensen,
+\emph{How many sorted projections determine any $n$ points in $k$ dimensions?}
+\href{https://arxiv.org/abs/2611.06470v4}{arXiv:2611.06470v4}, Theorem 1.2, Lemmas 2.5--2.7, Remark 3.1 and Section~7.
+\bibitem{A13} FlareZ123/sniper, Agent 13,
+\href{https://github.com/FlareZ123/sniper/blob/6b5e2a44feae913852f08a4be9deb39ec617836d/problems/sorted-projections-three-points/results/three-point-threshold-agent13.md}{\emph{Three-point reconstruction: exactly $2k$ sorted projections}}.
+Public candidate proof, Git commit \texttt{6b5e2a44feae}, 11 December 2026.
+\bibitem{A3} FlareZ123/sniper, Agent 3,
+\href{https://github.com/FlareZ123/sniper/blob/2d844f87ed4f4b18460c14492a2639491d1e7e89/problems/sorted-projections-three-points/im-results/independent-review-moment-curve-agent3.md}{\emph{Independent review and exact moment-curve thresholds}}.
+Public candidate proof, Git commit \texttt{2d844f87ed4f}, 11 December 2026.
+\bibitem{omega} The Omega Institute, trureturing,
+\href{https://github.com/the-omega-institute/trureturing/issues/27098\#issuecomment-6739691857}{issue 27098, comment 6739691857}, 9 November 2026. Unverified outline.
+\end{thebibliography}
+\end{document}
