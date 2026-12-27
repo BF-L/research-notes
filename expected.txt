@@ -1,0 +1,5 @@
+Boxes: 3598 | pairs: 6471003 | edges: 32615
+Triangles: 0 | proper coloring: 6 colors
+Induced copies: 341 | required crossings with multiplicity: 30976
+Two-color port palettes excluded: 256 / 256
+PASS
