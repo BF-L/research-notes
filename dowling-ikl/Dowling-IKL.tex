@@ -1,0 +1,140 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=24mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,xcolor,fancyhdr}
+\definecolor{ink}{HTML}{125965}
+\usepackage[colorlinks,urlcolor=ink,linkcolor=ink]{hyperref}
+\hypersetup{pdftitle={Inverse Kazhdan-Lusztig coefficients of Dowling geometries}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}ALGEBRAIC COMBINATORICS}
+\fancyhead[R]{\small\sffamily Dowling geometries}
+\fancyfoot[L]{\small\sffamily AI-assisted candidate note \quad / \quad Not peer-reviewed}\fancyfoot[R]{\small\thepage\ / 4}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\newcommand{\hd}[1]{\par\medskip{\large\bfseries\color{ink}#1}\par}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\Pq}{\mathcal P_q}
+\newcommand{\Qq}{\mathcal Q_q}
+\begin{document}
+{\LARGE\bfseries Inverse Kazhdan--Lusztig coefficients of\\[3pt]Dowling geometries via hypertrees\par}
+\medskip
+We give a counting rule without signs for every coefficient of the ordinary inverse Kazhdan--Lusztig polynomial of a Dowling geometry. It addresses Ferroni and Larson's Problem 5.1 [1]. The construction distinguishes the least label of each block and uses an ordered list of rooted hypertrees to account for the remaining labels.
+
+\hd{1. The objects}
+Let $G$ be a finite group of order $q$, and $D_n(G)$ its rank-$n$ Dowling geometry, $n\ge0$. Denote ordinary and inverse Kazhdan--Lusztig polynomials by $P_M(t)$ and $Q_M(t)$. Write $K_m$ for the graphic matroid of the complete graph on $m$ vertices. For the trivial group $D_n(G)=K_{n+1}$.
+
+A rooted ternary hypertree consists of a labelled root and an unordered set of unordered pairs of rooted ternary hypertrees, all on disjoint labels. The parent and the two child roots of each pair form one hyperedge of size three. A lone root is allowed. This is the classical rooted triangular cactus construction [2].
+
+\textbf{Counting rule.} Partition $[n]$ into an unordered set of nonempty blocks. In each block perform the following operations, using every label exactly once.
+\begin{enumerate}
+\item Root one hypertree at the least label. Choose any subset of the other labels on which to place its descendants, subject to the tree rule.
+\item Form an ordered list of rooted hypertrees on the remaining labels. The list may be empty.
+\item Mark every label except the block minimum independently by an element of $G$, including the roots in the list.
+\end{enumerate}
+\textbf{Theorem.} For every $j\ge0$, $[t^j]Q_{D_n(G)}(t)$ counts the resulting objects with $j$ hyperedges in total. For $n=0$ the empty partition contributes one.
+
+For example, in rank three there is just one possible hyperedge on the full block, with the minimum as parent and $q^2$ choices of marks. The polynomial is $(1+q)(1+2q)+q^2t$.
+
+\newpage
+\hd{2. Two incidence inversions}
+Work in formal power series over $\mathbb Q(t)$, suppressing $t$. Let $T$ count rooted hypertrees and $F$ count single unmarked blocks by exponential generating functions (EGFs), weighting each edge by $t$. Then
+\[
+ T=x\exp(tT^2/2),\qquad F(0)=0,\qquad
+ F'=\frac{\exp(tT^2/2)}{1-T}. \tag{1}
+\]
+Indeed the set of pairs gives the exponential. Removing the prescribed minimum leaves that set and the ordered list, contributing the factor $(1-T)^{-1}$. Prescribing the minimum on $s$ labels leaves $s-1$ free labels, changing $s!$ to $(s-1)!$ in the denominator. With $q^{s-1}$ markings per block the partition EGF is $\exp(F(qx)/q)$.
+
+Let $\Pq,\Qq$ be the rank EGFs for $P,Q$ on $D_n(G)$, with constant terms one. Set
+\[
+ A(x)=\sum_{m\ge1}P_{K_m}\frac{x^m}{m!},\qquad
+ B(x)=\sum_{m\ge1}Q_{K_m}\frac{x^m}{m!}.
+\]
+Thus $A'=\mathcal P_1$ and $B'=\mathcal Q_1$. Gao--Xie inversion [3] gives
+\[
+ \sum_{L\ {\rm flat}}(-1)^{\rk L}Q_{M|L}P_{M/L}
+ =\mathbf 1_{\{\rk M=0\}}. \tag{2}
+\]
+We use multiplicativity on direct sums, which for $Q$ follows by inverting the multiplicative $P$ on product lattices. Simplification preserves the flat lattice.
+
+For $K_m$, a partition into $k$ blocks of sizes $s_i$ gives restriction $\bigoplus_i K_{s_i}$ and simplified contraction $K_k$. Multiplying (2) by $(-x)^m/m!$ leaves sign $(-1)^k$ since the flat has rank $m-k$. Summing gives
+\[
+ A(-B(x))=-x, \tag{3}
+\]
+where the sole rank-zero term comes from $m=1$.
+
+For Dowling flats [4, 1, Sec.~4], the zero block of size $a$ may be empty. Each of the $k$ other blocks of size $s_i$ admits $q^{s_i-1}$ relative group labellings, by fixing one group label to the identity. The restriction is $D_a(G)\oplus\bigoplus_i K_{s_i}$ and the simplified contraction is $D_k(G)$. The flat rank $n-k$ again leaves sign $(-1)^k$ after multiplying by $(-x)^n/n!$. The zero block contributes $\Qq$ and each other block contributes $-B(qx)/q$. Hence
+\[
+ \Qq(x)\Pq\big(-B(qx)/q\big)=1. \tag{4}
+\]
+
+\newpage
+\hd{3. From the ordinary series to hypertrees}
+By Ferroni--Larson [1, Theorem 1.1 and Proposition 3.3], $\Pq(x)=\mathcal P_1(qx)^{1/q}$. Substituting in (4) and using (4) at group order one gives
+\[
+ \Qq(x)=\mathcal Q_1(qx)^{1/q}.
+\]
+All fractional powers have constant term one. It remains to prove $\log\mathcal Q_1=F$.
+
+Use the connected series $C(s,y)$ of [1, Proposition 3.1, (3)], with $C(0,y)=0$ and
+\[
+ C_s(s,y)=1+y+y h_y^{\langle-1\rangle}(s),\qquad
+ h_y(v)=y^{-1}\log(1+yv)+\log(1+v)-v .
+\]
+Here the inverse is compositional. In the simple series of [1, (5)], an object of rank $k$ on $n$ labels contributes degree $n-k$. Substituting $(tx,1/t)$ gives
+\[
+ \mathcal P_1(x)=\frac{\exp C(\log(1+tx),1/t)}{1+tx}.
+\]
+Introduce $z$ and $u$ by $\log(1-tB(x))=h_{1/t}(-tz)=-tu$. Since $B=x+O(x^2)$ and $h_y'(0)=1$, this defines $z=x+O(x^2)$. Then
+\[
+ u=-\log(1-z)-t^{-1}\log(1-tz)-z,\qquad
+ u_z=\frac{1-tz^2}{(1-z)(1-tz)} .
+\]
+For $c=C(-tu,1/t)$ the inverse in $C_s$ evaluates to $-tz$. Thus $c_z=-(1+t-tz)u_z$. Differentiation and the constant term give
+\[
+ c=\log(1-z)+\log(1-tz)-tz^2/2 .
+\]
+Now $x=-A(-B)$ by (3) and $B=(1-e^{-tu})/t$. Consequently
+\[
+ x_z=\mathcal P_1(-B)e^{-tu}u_z=e^c u_z
+ =(1-tz^2)e^{-tz^2/2}.
+\]
+Integration gives $x=ze^{-tz^2/2}$, so $z=T(x)$ by (1). Finally (4) gives $\log\mathcal Q_1=-c-tu$. Its $z$ derivative is $(1-tz)u_z$, whence
+\[
+ x(\log\mathcal Q_1)'=x\,\frac{(1-tz)u_z}{x_z}
+ =\frac{T}{1-T}=xF'.
+\]
+Since $\log\mathcal Q_1(0)=F(0)=0$, we obtain $\Qq(x)=\exp(F(qx)/q)$, as required. \hfill$\square$
+
+\newpage
+\hd{4. Block counts and verification}
+For $s\ge1$ write $b_{s,j}=s![x^st^j]F$. From $xF'=\sum_{\ell\ge1}T^\ell$, Lagrange inversion gives
+\[
+ [x^st^j]T^\ell=\frac{\ell}{s}[z^{s-\ell}t^j]\exp(stz^2/2).
+\]
+Only $\ell=s-2j>0$ contributes. Hence
+\[
+ b_{s,j}=\frac{(s-1)!(s-2j)s^j}{s\,2^j j!}\quad(0\le2j<s)
+\]
+and the other counts vanish. At $j=0$ the block count is $(s-1)!$. The full EGF at zero is $(1-qx)^{-1/q}$, giving the familiar absolute M\"obius number $\prod_{i=0}^{n-1}(1+iq)$.
+
+\textbf{Scope.} Gao and Xie introduced $Q$ [3]. Braden, Huh, Matherne, Proudfoot and Wang [5] proved nonnegativity. Vecchi [6] identified the top allowed coefficients of $P$ and $Q$ in odd rank, and [7] treated the braid leading coefficient. We use the group marking and ordinary enumeration of [1]. The contribution here is one counting rule for all degrees, including intermediate ones. The least-label choice gives no equivariant assertion. Inverse $Z$-polynomials and general matroids are outside the claim.
+
+\textbf{Checks.} The archive compares flat-type inversion with the block recurrence at $0\le n\le18$, $1\le q\le n+1$ (190 pairs). Separate internal reviews reported 27 explicit flat-poset tests, including $S_3$ in rank five with 8,648 flats and $Q=43225+55656t+19440t^2$, and direct object counts for $q=6$ in ranks four and five. These separate enumerations are outside the archive. Finite checks supplement the proof.
+
+\hd{References and status}
+\small\raggedright
+[1] L. Ferroni and M. Larson, \emph{Kazhdan--Lusztig polynomials of Dowling geometries}, \href{https://arxiv.org/abs/2605.04043v1}{arXiv:2605.04043v1}, especially pp.~6--10. See also \href{https://arxiv.org/abs/2303.02253}{arXiv:2303.02253}.
+
+[2] P. Leroux, \emph{Enumerative problems inspired by Mayer's theory of cluster integrals}, \href{https://arxiv.org/abs/math/0401001}{arXiv:math/0401001}.
+
+[3] A. L. L. Gao and M. H. Y. Xie, \emph{The inverse Kazhdan--Lusztig polynomial of a matroid}.
+
+[4] T. A. Dowling, \emph{A class of geometric lattices based on finite groups}.
+
+[5] T. Braden et al., \emph{Singular Hodge theory for combinatorial geometries}, Theorem 1.5 as cited in [1, Sec.~5.1].
+
+[6] L. Vecchi, \emph{On matroid modularity and the coefficients of the inverse Kazhdan--Lusztig polynomial of a matroid}, Theorem 4.1 as cited in [7, Sec.~4].
+
+[7] Gao, Proudfoot, Yang and Zhang, \href{https://arxiv.org/abs/2311.06929}{arXiv:2311.06929}, Theorem 1.7.
+
+\medskip
+AI-assisted candidate note. Two internal proof reviews and a limited literature check. No external peer review or global priority claim.
+\end{document}
