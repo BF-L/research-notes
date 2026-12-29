@@ -2,6 +2,10 @@
 
 Research note R73 · 29 December 2026 (UTC) · AI-assisted work, released for independent verification. Repository maintainer: LBF.
 
+## Lean 4 verification
+
+The [reproducible Lean 4 artifact](lean/README.md) includes nine compiled modules, the verification log and toolchain instructions. The two new directions (weak-law necessity and supercritical separation) are kernel-checked without external moment hypotheses. The complete equivalences are checked as explicit conditional statements using Pinsky's published moment estimates, which are not formalized here. See [Public.lean](lean/Public.lean) for formal statements.
+
 ## Result
 
 Let $`\pi`$ be uniform on the symmetric group $`S_n`$. For $`1\le k\le n`$, let $`Z_{n,k}`$ count the increasing subsequences of length $`k`$, i.e. the index sets $`i_1<\cdots<i_k`$ for which $`\pi(i_1)<\cdots<\pi(i_k)`$. Then $`\mathbb E Z_{n,k}=\binom nk/k!`$.
