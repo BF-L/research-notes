@@ -1,6 +1,6 @@
 # Sorted projections of four and five points
 
-**Candidate theorem.** For every integer $k\ge 3$, $m_k(4)=m_k(5)=3k-2$. Here $m_k(n)$ is the shortest list of directions separating all real multisets of size $n$ in $\mathbb R^k$.
+**Candidate theorem.** For every integer $`k\ge 3`$, $`m_k(4)=m_k(5)=3k-2`$. Here $`m_k(n)`$ is the shortest list of directions separating all real multisets of size $`n`$ in $`\mathbb R^k`$.
 
 Choose one list before seeing the points. Each direction has a label and reports a sorted list of scalar projections. Point identities do not carry across lists. Repetitions and ties are allowed. Almost every list of the stated length works for **all** inputs of both sizes simultaneously, with respect to Lebesgue measure or product surface measure for unit directions.
 
@@ -8,9 +8,9 @@ Read the [nine-page proof](proof.pdf) or its [LaTeX source](proof.tex). Sections
 
 ## What changes
 
-- [Dym et al., Theorems 4–5](https://arxiv.org/abs/2510.22186v3) give full-spark sufficiency at $n(k-1)+1$ and the hypercube obstruction. See also [Lester and Sørensen, Lemmas 2.5–2.6](https://arxiv.org/abs/2611.06470v4). The obstruction rules out **every** list of length at most $3k-3$ for both sizes.
-- This note proposes the matching generic upper bounds. It makes no assertion for every full-spark list at this length, prescribed curves, or larger sets. In fact, Lester and Sørensen, Theorem 1.2(b), already imply that at least $3k-1$ directions are needed for six points; their Remark A.3 gives failing full-spark lists. This is not an extension to six points. In the plane the two minima are 4 and 5, respectively.
-- Earlier public candidate proofs for triples give $2k$ generic directions and, for $k\ge3$, $2k+1$ generic moment-curve nodes. See references 3–5 in the proof. No three-point novelty is claimed.
+- [Dym et al., Theorems 4–5](https://arxiv.org/abs/2510.22186v3) give full-spark sufficiency at $`n(k-1)+1`$ and the hypercube obstruction. See also [Lester and Sørensen, Lemmas 2.5–2.6](https://arxiv.org/abs/2611.06470v4). The obstruction rules out **every** list of length at most $`3k-3`$ for both sizes.
+- This note proposes the matching generic upper bounds. It makes no assertion for every full-spark list at this length, prescribed curves, or larger sets. In fact, Lester and Sørensen, Theorem 1.2(b), already imply that at least $`3k-1`$ directions are needed for six points; their Remark A.3 gives failing full-spark lists. This is not an extension to six points. In the plane the two minima are 4 and 5, respectively.
+- Earlier public candidate proofs for triples give $`2k`$ generic directions and, for $`k\ge3`$, $`2k+1`$ generic moment-curve nodes. See references 3–5 in the proof. No three-point novelty is claimed.
 
 ## Reproduce the finite check
 

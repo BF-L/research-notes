@@ -52,17 +52,19 @@ For $`n\ge2`$, double-center the matrix by setting $`b_{ij}=a_{ij}-a_{i\cdot}-a_
 The last step uses the zero row and column sums. Also $`b`$ is orthogonal to $`a-b`$ for the entrywise inner product, because $`a-b`$ is a sum of row and column functions. Consequently
 
 ```math
-\operatorname{Var}_P X=\frac{B}{n-1}\le\frac{n\mu}{n-1}.
-\tag{1}
+\mathrm{Var}_P X=\frac{B}{n-1}\le\frac{n\mu}{n-1}.
 ```
+
+**(1)**
 
 In particular, for $`n\ge k\ge400`$ and $`w=\lceil2n/\sqrt{k}\rceil`$,
 
 ```math
 \mu\le4n/\sqrt{k}+3,\qquad
-\operatorname{Var}_P X\le10n/\sqrt{k}.
-\tag{2}
+\mathrm{Var}_P X\le10n/\sqrt{k}.
 ```
+
+**(2)**
 
 Indeed, $`n/\sqrt{k}\ge20`$ and $`n/(n-1)\le2`$.
 
@@ -85,29 +87,32 @@ The two counts are independent hypergeometric random variables with variance $`k
 &=\sqrt{\frac{k(n-k)(n^2-1)}{3n}}\\
 &\le n\sqrt{k/3}.
 \end{aligned}
-\tag{3}
 ```
+
+**(3)**
 
 Let $`U`$ be the number of selected points in the band before sorting and $`V`$ the number outside it after sorting. By independence of the original permutation and the chosen positions, $`\mathbb EU=k\mu/n`$. By (3), for $`w>0`$, $`\mathbb EV\le n\sqrt{k/3}/w`$. Unselected points are unchanged, so exactly
 
 ```math
 X_1-X_0=k-U-V,\qquad |X_1-X_0|\le k.
-\tag{4}
 ```
+
+**(4)**
 
 For the band in (2), $`\mathbb EU/k\le4/\sqrt k+3/n\le0.2075`$, and $`\mathbb EV/k\le1/(2\sqrt3)`$. Their sum is less than $`1/2`$. Hence
 
 ```math
 \Delta=\mathbb E_Q X-\mathbb E_P X\ge k/2.
-\tag{5}
 ```
+
+**(5)**
 
 ## 4. A quantitative obstruction to the weak law
 
 From (2) and (4),
 
 ```math
-\mathbb E_Q(X-\mu)^2\le2\operatorname{Var}_P X+2k^2
+\mathbb E_Q(X-\mu)^2\le2\mathrm{Var}_P X+2k^2
 \le20n/\sqrt k+2k^2.
 ```
 
@@ -122,8 +127,9 @@ With $`Y=X-\mu`$, (5) therefore implies the finite-$`n`$ estimate
 
 ```math
 \boxed{\displaystyle \delta\ge\frac{1}{16+240n/k^{5/2}}}\qquad(n\ge k\ge400).
-\tag{6}
 ```
+
+**(6)**
 
 An alternative truncation yields a stronger bound in some regimes. Let $`\sigma=\sqrt{10n/\sqrt k}`$, $`R=k+2\sigma`$, and $`h(y)=\max(-R,\min(y,R))`$. On the event $`|X_0-\mu|\le2\sigma`$, both centered counts lie in $`[-R,R]`$. Its complement has probability at most $`1/4`$ by (2). Because $`h`$ is monotone and 1-Lipschitz, the loss of increment due to truncation is at most $`k`$ on that complement. Thus
 
@@ -135,8 +141,9 @@ and
 
 ```math
 \boxed{\displaystyle \delta\ge\frac{1}{8+16\sqrt{10n/k^{5/2}}}}.
-\tag{7}
 ```
+
+**(7)**
 
 If $`k_n`$ is not $`o(n^{2/5})`$, some infinite subsequence satisfies $`k_n\ge c n^{2/5}`$ for a constant $`c>0`$. Eventually $`k_n\ge400`$ on this subsequence and (6) is bounded below by $`1/(16+240c^{-5/2})>0`$. Consequently $`\delta`$ cannot tend to zero. Pinsky's sufficiency [1, Theorem 1(i), Corollary 1(i)] completes the first equivalence in the theorem.
 
@@ -145,7 +152,7 @@ If $`k_n`$ is not $`o(n^{2/5})`$, some infinite subsequence satisfies $`k_n\ge c
 Suppose $`\rho=k^{5/2}/n\to\infty`$. Choose $`a=\min(\sqrt\rho,k^{1/4})`$ and redefine the band using $`w=\lceil an/\sqrt k\rceil`$. Then $`a\to\infty`$, $`a/\sqrt k\to0`$, and $`a/\rho\to0`$. By (1),
 
 ```math
-\frac{\operatorname{Var}_P X}{k^2}\le 4a/\rho+6/k^2=:v\longrightarrow0.
+\frac{\mathrm{Var}_P X}{k^2}\le 4a/\rho+6/k^2=:v\longrightarrow0.
 ```
 
 Equations (3) and (4) also yield

@@ -2,11 +2,11 @@
 
 [Sen Cao, Remark 3.3](https://arxiv.org/html/2612.07048v1#S3) asks whether a doubly stochastic matrix of order six can have a real spectrum that no symmetric entrywise nonnegative matrix realizes. **Yes.** The obstruction is the sign of the determinant once the first and third power sums vanish.
 
-Write $\mathrm{RDIEP}_n$ for the real spectra of doubly stochastic matrices and $\mathrm{SNIEP}_n$ for the spectra of real symmetric nonnegative matrices of order $n$. Spectra include multiplicities. The symmetric realization in the latter class need not have prescribed row or column sums.
+Write $`\mathrm{RDIEP}_n`$ for the real spectra of doubly stochastic matrices and $`\mathrm{SNIEP}_n`$ for the spectra of real symmetric nonnegative matrices of order $`n`$. Spectra include multiplicities. The symmetric realization in the latter class need not have prescribed row or column sums.
 
 ## A rational witness
 
-Divide the following integer matrix $A$ by 22. This smaller-denominator witness replaces the original denominator-278 example as the primary certificate. The [original version remains available in the Git history](https://github.com/BF-L/research-notes/tree/c7632c4609152498a6518d38dc2a0c2ac27acc9e/doubly-stochastic-spectrum-6). We do not claim that 22 is the smallest possible denominator.
+Divide the following integer matrix $`A`$ by 22. This smaller-denominator witness replaces the original denominator-278 example as the primary certificate. The [original version remains available in the Git history](https://github.com/BF-L/research-notes/tree/c7632c4609152498a6518d38dc2a0c2ac27acc9e/doubly-stochastic-spectrum-6). We do not claim that 22 is the smallest possible denominator.
 
 ~~~text
  0  5  0  0 17  0
@@ -26,7 +26,7 @@ P(x)=\det(xI-A)={}&x^6-693x^4+108678x^2\\
 \end{aligned}
 ```
 
-| $x$ | $P(x)$ |
+| $`x`$ | $`P(x)`$ |
 | ---: | ---: |
 | -22 | 7376160 |
 | -19 | -801222 |
@@ -36,21 +36,21 @@ P(x)=\det(xI-A)={}&x^6-693x^4+108678x^2\\
 | 18 | -6494560 |
 | 23 | 7788450 |
 
-The signs alternate strictly, so each of the six consecutive open intervals contains a root. The degree forces six distinct real roots. The row sums give the root 22 in the last interval. Newton's identities applied to the vanishing coefficients of degrees five and three give $\mathrm{tr}A=\mathrm{tr}(A^3)=0$. Also $\det A=P(0)>0$.
+The signs alternate strictly, so each of the six consecutive open intervals contains a root. The degree forces six distinct real roots. The row sums give the root 22 in the last interval. Newton's identities applied to the vanishing coefficients of degrees five and three give $`\mathrm{tr}A=\mathrm{tr}(A^3)=0`$. Also $`\det A=P(0)>0`$.
 
 The matrix can also be written as a convex combination of four permutation matrices: with row-to-column permutations `214563`, `514362`, `534162`, and `564312`, the respective numerator weights are 5, 4, 3, and 10. This gives a compact construction with 13 nonzero entries.
 
 ## Why no symmetric realization exists
 
-**Lemma.** A symmetric nonnegative matrix $S$ of order six with $\mathrm{tr} S=\mathrm{tr}(S^3)=0$ has nonpositive determinant.
+**Lemma.** A symmetric nonnegative matrix $`S`$ of order six with $`\mathrm{tr} S=\mathrm{tr}(S^3)=0`$ has nonpositive determinant.
 
-**Proof.** The diagonal vanishes by nonnegativity. Join distinct vertices $i,j$ if $S_{ij}>0$. Let $T$ be the set of strictly increasing triples of vertices (i.e., `1 <= i < j < k <= 6`). Since
+**Proof.** The diagonal vanishes by nonnegativity. Join distinct vertices $`i,j`$ if $`S_{ij}>0`$. Let $`T`$ be the set of strictly increasing triples of vertices (i.e., `1 <= i < j < k <= 6`). Since
 
 ```math
 0=\mathrm{tr}(S^3)=6\sum_{(i,j,k)\in T}S_{ij}S_{jk}S_{ki},
 ```
 
-the graph contains no triangle. The classical Ramsey fact $R(3,3)=6$ gives three independent vertices. Indeed, a vertex has at least three neighbors or at least three nonneighbors among the other five vertices. Three neighbors are independent. Among three nonneighbors some pair is nonadjacent, and that pair together with the chosen vertex is independent.
+the graph contains no triangle. The classical Ramsey fact $`R(3,3)=6`$ gives three independent vertices. Indeed, a vertex has at least three neighbors or at least three nonneighbors among the other five vertices. Three neighbors are independent. Among three nonneighbors some pair is nonadjacent, and that pair together with the chosen vertex is independent.
 
 Simultaneously permute rows and columns to place this independent triple first. Then
 
@@ -58,13 +58,13 @@ Simultaneously permute rows and columns to place this independent triple first. 
 S=\begin{pmatrix}0&B\\B^{\mathsf T}&C\end{pmatrix}
 ```
 
-with blocks of order three. Exchanging the two groups of three columns has sign $(-1)^9=-1$ and gives a block triangular matrix with diagonal blocks $B$ and $B^{\mathsf T}$. Thus $\det S=-(\det B)^2\le 0$. This proves the lemma.
+with blocks of order three. Exchanging the two groups of three columns has sign $`(-1)^9=-1`$ and gives a block triangular matrix with diagonal blocks $`B`$ and $`B^{\mathsf T}`$. Thus $`\det S=-(\det B)^2\le 0`$. This proves the lemma.
 
-If a symmetric nonnegative matrix realized the spectrum of $A/22$, multiplying that matrix by 22 would give such an $S$ with the spectrum of $A$. The traces of their first and third powers agree, but the lemma contradicts $\det S=\det A>0$. Hence the spectrum of $A/22$ lies in $\mathrm{RDIEP}_6\setminus\mathrm{SNIEP}_6$.
+If a symmetric nonnegative matrix realized the spectrum of $`A/22`$, multiplying that matrix by 22 would give such an $`S`$ with the spectrum of $`A`$. The traces of their first and third powers agree, but the lemma contradicts $`\det S=\det A>0`$. Hence the spectrum of $`A/22`$ lies in $`\mathrm{RDIEP}_6\setminus\mathrm{SNIEP}_6`$.
 
 ## Dimension classification and prior work
 
-Cao's Theorem 1.1 separates the real and symmetric **doubly stochastic** problems for all orders at least four. As Cao explains in Remark 3.3, the order-six example $D_4\oplus E_2$ there does admit a symmetric nonnegative realization. The stronger separation in Cao's Theorem 1.2 covers order five and all orders at least seven.
+Cao's Theorem 1.1 separates the real and symmetric **doubly stochastic** problems for all orders at least four. As Cao explains in Remark 3.3, the order-six example $`D_4\oplus E_2`$ there does admit a symmetric nonnegative realization. The stronger separation in Cao's Theorem 1.2 covers order five and all orders at least seven.
 
 The earlier real versus symmetric nonnegative separations [2, 3] allow unrestricted row and column sums. For orders at most four, Loewy and London's equality of the real and symmetric nonnegative spectral classes, cited in [1], implies inclusion for doubly stochastic real spectra. Combining these facts with the witness above gives
 
