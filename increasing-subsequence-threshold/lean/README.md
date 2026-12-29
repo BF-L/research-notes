@@ -40,6 +40,12 @@ bash verify.sh
 
 An existing mathlib v4.19.0 checkout with compiled dependencies can be used by setting `MATHLIB` to its absolute path. The script compiles all nine files in a temporary directory, using only the specified dependency tree and the Lean distribution. It checks the axiom output for all four public statements. A successful run ends with `All nine modules checked.` See [verification.log](verification.log) for the recorded run. Standard Lean axioms are `propext`, `Classical.choice` and `Quot.sound`. Axiom output does not remove hypotheses in theorem statements.
 
+### Lake build status (29 December 2026)
+
+The released directory is a source bundle, not a standalone Lake package: it does not contain a `lakefile.lean` or `lakefile.toml`. Running `lake build` directly here therefore exits with a missing-configuration error. Use `bash verify.sh` for the reproducible verification described above.
+
+As an additional check, all nine released Lean sources were copied byte-for-byte into an isolated Lake package with Lean 4.19.0 and mathlib v4.19.0 (the default build target included all nine modules). Running `lake build` there completed successfully with exit status 0 and 57 recorded axiom reports. No proof source was changed. This checks compilation, not the two external Pinsky moment estimates, which remain explicit hypotheses of the conditional theorems as described above.
+
 ## Provenance and license
 
 ChatGPT/Codex generated and revised this Lean implementation, ran the compiler and checked the reported axiom lists. Kernel checking does not establish historical priority or constitute external peer review.
