@@ -19,12 +19,12 @@ Divide the following integer matrix $A$ by 278.
 
 All entries are nonnegative and every row and column sums to 278. Before normalization the characteristic polynomial is
 
-$$
+```math
 \begin{aligned}
 P(x)=\det(xI-A)={}&x^6-112148x^4+2770846696x^2\\
 &-21379089600x+37550749920.
 \end{aligned}
-$$
+```
 
 | $x$ | $P(x)$ |
 | ---: | ---: |
@@ -44,17 +44,17 @@ The signs alternate strictly, so each of the six consecutive open intervals cont
 
 **Proof.** The diagonal vanishes by nonnegativity. Join distinct vertices $i,j$ if $S_{ij}>0$. Since
 
-$$
+```math
 0=\mathrm{tr}(S^3)=6\sum_{i<j<k}S_{ij}S_{jk}S_{ki},
-$$
+```
 
 the graph contains no triangle. The classical Ramsey fact $R(3,3)=6$ gives three independent vertices. Indeed, a vertex has at least three neighbors or at least three nonneighbors among the other five vertices. Three neighbors are independent. Among three nonneighbors some pair is nonadjacent, and that pair together with the chosen vertex is independent.
 
 Simultaneously permute rows and columns to place this independent triple first. Then
 
-$$
+```math
 S=\begin{pmatrix}0&B\\B^{\mathsf T}&C\end{pmatrix}
-$$
+```
 
 with blocks of order three. Exchanging the two groups of three columns has sign $(-1)^9=-1$ and gives a block triangular matrix with diagonal blocks $B$ and $B^{\mathsf T}$. Thus $\det S=-(\det B)^2\le 0$. This proves the lemma.
 
@@ -66,10 +66,10 @@ Cao's Theorem 1.1 separates the real and symmetric **doubly stochastic** problem
 
 The earlier real versus symmetric nonnegative separations [2, 3] allow unrestricted row and column sums. For orders at most four, Loewy and London's equality of the real and symmetric nonnegative spectral classes, cited in [1], implies inclusion for doubly stochastic real spectra. Combining these facts with the witness above gives
 
-$$
+```math
 \mathrm{RDIEP}_n\not\subseteq\mathrm{SNIEP}_n
 \quad\Longleftrightarrow\quad n\ge 5.
-$$
+```
 
 ## Reproduce the certificate
 
