@@ -42,10 +42,10 @@ The signs alternate strictly, so each of the six consecutive open intervals cont
 
 **Lemma.** A symmetric nonnegative matrix $S$ of order six with $\mathrm{tr} S=\mathrm{tr}(S^3)=0$ has nonpositive determinant.
 
-**Proof.** The diagonal vanishes by nonnegativity. Join distinct vertices $i,j$ if $S_{ij}>0$. Since
+**Proof.** The diagonal vanishes by nonnegativity. Join distinct vertices $i,j$ if $S_{ij}>0$. Let $T$ be the set of strictly increasing triples of vertices (i.e., `1 <= i < j < k <= 6`). Since
 
 ```math
-0=\mathrm{tr}(S^3)=6\sum_{i<j<k}S_{ij}S_{jk}S_{ki},
+0=\mathrm{tr}(S^3)=6\sum_{(i,j,k)\in T}S_{ij}S_{jk}S_{ki},
 ```
 
 the graph contains no triangle. The classical Ramsey fact $R(3,3)=6$ gives three independent vertices. Indeed, a vertex has at least three neighbors or at least three nonneighbors among the other five vertices. Three neighbors are independent. Among three nonneighbors some pair is nonadjacent, and that pair together with the chosen vertex is independent.
