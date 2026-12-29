@@ -6,37 +6,39 @@ Write $\mathrm{RDIEP}_n$ for the real spectra of doubly stochastic matrices and 
 
 ## A rational witness
 
-Divide the following integer matrix $A$ by 278.
+Divide the following integer matrix $A$ by 22. This smaller-denominator witness replaces the original denominator-278 example as the primary certificate. The [original version remains available in the Git history](https://github.com/BF-L/research-notes/tree/c7632c4609152498a6518d38dc2a0c2ac27acc9e/doubly-stochastic-spectrum-6). We do not claim that 22 is the smallest possible denominator.
 
 ~~~text
-  0 106   0   0 172   0
-131   0  11   0   0 136
-  0   0   0 278   0   0
- 11   0 177   0  90   0
-136   0   0   0   0 142
-  0 172  90   0  16   0
+ 0  5  0  0 17  0
+ 9  0  3  0  0 10
+ 0  0  0 22  0  0
+ 3  0 14  0  5  0
+10  0  0  0  0 12
+ 0 17  5  0  0  0
 ~~~
 
-All entries are nonnegative and every row and column sums to 278. Before normalization the characteristic polynomial is
+All entries are nonnegative and every row and column sums to 22. Before normalization the characteristic polynomial is
 
 ```math
 \begin{aligned}
-P(x)=\det(xI-A)={}&x^6-112148x^4+2770846696x^2\\
-&-21379089600x+37550749920.
+P(x)=\det(xI-A)={}&x^6-693x^4+108678x^2\\
+&-167640x+47432.
 \end{aligned}
 ```
 
 | $x$ | $P(x)$ |
 | ---: | ---: |
-| -278 | 11886773817600 |
-| -222 | -11349048000000 |
-| -195 | 2393426810445 |
-| 4 | -3660767136 |
-| 28 | 1542829500000 |
-| 195 | -5944418133555 |
-| 279 | 1884557927589 |
+| -22 | 7376160 |
+| -19 | -801222 |
+| 0 | 47432 |
+| 1 | -12222 |
+| 3 | 467210 |
+| 18 | -6494560 |
+| 23 | 7788450 |
 
-The signs alternate strictly, so each of the six consecutive open intervals contains a root. The degree forces six distinct real roots. The row sums give the root 278 in the last interval. Newton's identities applied to the vanishing coefficients of degrees five and three give $\mathrm{tr}A=\mathrm{tr}(A^3)=0$. Also $\det A=P(0)>0$.
+The signs alternate strictly, so each of the six consecutive open intervals contains a root. The degree forces six distinct real roots. The row sums give the root 22 in the last interval. Newton's identities applied to the vanishing coefficients of degrees five and three give $\mathrm{tr}A=\mathrm{tr}(A^3)=0$. Also $\det A=P(0)>0$.
+
+The matrix can also be written as a convex combination of four permutation matrices: with row-to-column permutations `214563`, `514362`, `534162`, and `564312`, the respective numerator weights are 5, 4, 3, and 10. This gives a compact construction with 13 nonzero entries.
 
 ## Why no symmetric realization exists
 
@@ -58,7 +60,7 @@ S=\begin{pmatrix}0&B\\B^{\mathsf T}&C\end{pmatrix}
 
 with blocks of order three. Exchanging the two groups of three columns has sign $(-1)^9=-1$ and gives a block triangular matrix with diagonal blocks $B$ and $B^{\mathsf T}$. Thus $\det S=-(\det B)^2\le 0$. This proves the lemma.
 
-If a symmetric nonnegative matrix realized the spectrum of $A/278$, multiplying that matrix by 278 would give such an $S$ with the spectrum of $A$. The traces of their first and third powers agree, but the lemma contradicts $\det S=\det A>0$. Hence the spectrum of $A/278$ lies in $\mathrm{RDIEP}_6\setminus\mathrm{SNIEP}_6$.
+If a symmetric nonnegative matrix realized the spectrum of $A/22$, multiplying that matrix by 22 would give such an $S$ with the spectrum of $A$. The traces of their first and third powers agree, but the lemma contradicts $\det S=\det A>0$. Hence the spectrum of $A/22$ lies in $\mathrm{RDIEP}_6\setminus\mathrm{SNIEP}_6$.
 
 ## Dimension classification and prior work
 
@@ -79,10 +81,10 @@ From this directory run [check_six.py](check_six.py) with Python 3.8 or later. I
 python3 check_six.py
 ~~~
 
-The checker computes the characteristic coefficients by Newton's identities, then evaluates determinants by permutation expansion. It checks the margins, the two traces, the positive determinant, the root 278 and the seven evaluations above. It prints the table followed by
+The checker computes the characteristic coefficients by Newton's identities, then evaluates determinants by permutation expansion. It checks the margins, the two traces, the positive determinant, the root 22 and the seven evaluations above. It prints the table followed by
 
 ~~~text
-PASS: margins, polynomial, six intervals, root 278, traces and determinant
+PASS: margins, polynomial, six intervals, root 22, traces and determinant
 ~~~
 
 The graph argument is proved above and requires no numerical approximation.
