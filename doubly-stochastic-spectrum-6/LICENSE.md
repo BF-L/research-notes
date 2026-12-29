@@ -1,0 +1,28 @@
+# Scope
+
+LBF acts only as repository maintainer and licensor to the extent of rights that can be granted, not as a claim of academic authorship. The original documentation in README.md and the project-generated matrix and certificate data, are offered under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent licensable. Attribute this technical note and its source, link the license, and indicate changes.
+
+The following MIT terms apply only to original code in check_six.py, to the extent licensable. Third-party material and rights, linked publications, and external tools are excluded. No exclusive rights in mathematical facts are asserted.
+
+## MIT License
+
+Copyright (c) 2026 LBF (to the extent of rights held)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
