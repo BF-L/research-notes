@@ -1,0 +1,231 @@
+ℹ [2/36] Replayed AnalysisBounds
+info: ././././AnalysisBounds.lean:19:0: 'R73.Analysis.bandLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3/36] Replayed Band
+info: ././././Band.lean:196:0: 'R73.Bands.band_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Band.lean:197:0: 'R73.Bands.mean_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Band.lean:198:0: 'R73.Bands.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Band.lean:199:0: 'R73.Bands.variance_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Band.lean:200:0: 'R73.Bands.variance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Band.lean:304:0: 'R73.Bands.hits_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Band.lean:305:0: 'R73.Bands.band_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Band.lean:306:0: 'R73.Bands.band_mean_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Band.lean:307:0: 'R73.Bands.band_var_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Band.lean:308:0: 'R73.Bands.band_ceil' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Band.lean:309:0: 'R73.Bands.band_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Band.lean:310:0: 'R73.Bands.scaled_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Band.lean:311:0: 'R73.Bands.eq_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/36] Replayed Distance
+info: ././././Distance.lean:75:0: 'R73.cut_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Distance.lean:226:0: 'R73.expected_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Distance.lean:415:0: 'R73.sorting_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/36] Replayed R73Sort
+info: ././././R73Sort.lean:316:0: 'R73Sort.L_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././R73Sort.lean:317:0: 'R73Sort.Q_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././R73Sort.lean:318:0: 'R73Sort.meanL' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././R73Sort.lean:319:0: 'R73Sort.tv_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././R73Sort.lean:320:0: 'R73Sort.sort_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././R73Sort.lean:321:0: 'R73Sort.sort_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././R73Sort.lean:322:0: 'R73Sort.fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././R73Sort.lean:323:0: 'R73Sort.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././R73Sort.lean:324:0: 'R73Sort.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././R73Sort.lean:325:0: 'R73Sort.P_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././R73Sort.lean:326:0: 'R73Sort.P_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././R73Sort.lean:327:0: 'R73Sort.Q_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././R73Sort.lean:328:0: 'R73Sort.planted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././R73Sort.lean:329:0: 'R73Sort.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././R73Sort.lean:330:0: 'R73Sort.meanZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././R73Sort.lean:331:0: 'R73Sort.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././R73Sort.lean:332:0: 'R73Sort.tv_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././R73Sort.lean:333:0: 'R73Sort.tv_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././R73Sort.lean:334:0: 'R73Sort.cut_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././R73Sort.lean:335:0: 'R73Sort.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././R73Sort.lean:336:0: 'R73Sort.change_on_sort' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././R73Sort.lean:337:0: 'R73Sort.sorted_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6/36] Replayed Tail
+info: ././././Tail.lean:64:0: 'R73.Analysis.bandLimits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Tail.lean:65:0: 'R73.Analysis.tailErrorLimits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7/36] Replayed Bridge
+info: ././././Bridge.lean:71:0: 'R73.mean_missed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Bridge.lean:211:0: 'R73.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Bridge.lean:278:0: 'R73.finite_TV' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Bridge.lean:280:0: 'R73.mean_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Bridge.lean:281:0: 'R73.avg_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Bridge.lean:282:0: 'R73.master' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/36] Replayed InterlaceInject
+info: ././././InterlaceInject.lean:210:0: 'R73Nibelungen.support_maps_to' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././InterlaceInject.lean:211:0: 'R73Nibelungen.inc_mul_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././InterlaceInject.lean:212:0: 'R73Nibelungen.inc_image_eqOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././InterlaceInject.lean:213:0: 'R73Nibelungen.two_chain_images_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././InterlaceInject.lean:214:0: 'R73Nibelungen.prefix_filter_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././InterlaceInject.lean:215:0: 'R73Nibelungen.prefix_count_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././InterlaceInject.lean:216:0: 'R73Nibelungen.chain_image_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././InterlaceInject.lean:217:0: 'R73Nibelungen.common_prefixes_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././InterlaceInject.lean:218:0: 'R73Nibelungen.subset_prefix_filter_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././InterlaceInject.lean:219:0: 'R73Nibelungen.subset_prefix_count_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././InterlaceInject.lean:220:0: 'R73Nibelungen.chain_image_sdiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././InterlaceInject.lean:221:0: 'R73Nibelungen.gap_members_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././InterlaceInject.lean:222:0: 'R73Nibelungen.gap_sizes_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9/36] Replayed FiberEncode
+info: ././././FiberEncode.lean:128:0: 'R73Nibelungen.gap_mem_subset_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././FiberEncode.lean:129:0: 'R73Nibelungen.gap_union_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././FiberEncode.lean:130:0: 'R73Nibelungen.gap_block_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././FiberEncode.lean:131:0: 'R73Nibelungen.fixedCoreEncode_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././FiberEncode.lean:132:0: 'R73Nibelungen.fixedCore_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [10/36] Replayed CoreUnique
+info: ././././CoreUnique.lean:172:0: 'R73Nibelungen.prefix_eq_of_below_agree' depends on axioms: [propext, Quot.sound]
+info: ././././CoreUnique.lean:173:0: 'R73Nibelungen.prefix_strict_after_mem' depends on axioms: [propext, Quot.sound]
+info: ././././CoreUnique.lean:174:0: 'R73Nibelungen.first_core_difference_gap_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CoreUnique.lean:175:0: 'R73Nibelungen.core_unique_of_block_cards' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CoreUnique.lean:176:0: 'R73Nibelungen.signature_core_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CoreUnique.lean:177:0: 'R73Nibelungen.signature_fiber_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [11/36] Replayed Threshold
+info: ././././Threshold.lean:70:0: 'R73.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Threshold.lean:155:0: 'R73.supercritical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Threshold.lean:156:0: 'R73.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [12/36] Replayed Conditional
+info: ././././Conditional.lean:76:0: 'R73.conditional_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Conditional.lean:77:0: 'R73.conditional_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Conditional.lean:78:0: 'R73.window_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [13/36] Replayed Public
+info: ././././Public.lean:102:0: 'R73.weak_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Public.lean:103:0: 'R73.supercritical_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Public.lean:104:0: 'R73.weak_iff_given_smallMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Public.lean:105:0: 'R73.zero_iff_given_windowMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [14/36] Replayed MomentProgress
+info: ././././MomentProgress.lean:109:0: 'R73.inc_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././MomentProgress.lean:110:0: 'R73.normalized_second_moment_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././MomentProgress.lean:111:0: 'R73.moment_centered_eq_raw_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././MomentProgress.lean:112:0: 'R73.smallMoment_of_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././MomentProgress.lean:113:0: 'R73.windowMoment_of_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././MomentProgress.lean:114:0: 'R73.second_moment_pair_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [15/36] Replayed DisjointProgress
+info: ././././DisjointProgress.lean:50:0: 'R73.indicator_sort_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././DisjointProgress.lean:51:0: 'R73.pairProb_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [16/36] Replayed SupportPairProgress
+info: ././././SupportPairProgress.lean:98:0: 'R73.supported_perm_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SupportPairProgress.lean:99:0: 'R73.inc_sorted_mul_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SupportPairProgress.lean:100:0: 'R73.pair_sort_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SupportPairProgress.lean:101:0: 'R73.pairProb_eq_chainPermCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [17/36] Replayed LocalSupportProgress
+info: ././././LocalSupportProgress.lean:64:0: 'R73.inc_ofSubtype_iff' depends on axioms: [propext, Quot.sound]
+info: ././././LocalSupportProgress.lean:65:0: 'R73.supported_mem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././LocalSupportProgress.lean:66:0: 'R73.chainPermCount_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18/36] Replayed StandardSupportProgress
+info: ././././StandardSupportProgress.lean:92:0: 'R73.standardChain_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././StandardSupportProgress.lean:93:0: 'R73.standardChain_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././StandardSupportProgress.lean:94:0: 'R73.standardChain_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././StandardSupportProgress.lean:95:0: 'R73.standardChain_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././StandardSupportProgress.lean:96:0: 'R73.localInc_standard_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././StandardSupportProgress.lean:97:0: 'R73.chainPermCount_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [19/36] Replayed OverlapProgress
+info: ././././OverlapProgress.lean:51:0: 'R73.centered_moment_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././OverlapProgress.lean:52:0: 'R73.centered_moment_le_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [20/36] Replayed SupportGroupingProgress
+info: ././././SupportGroupingProgress.lean:84:0: 'R73.standardChain_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SupportGroupingProgress.lean:85:0: 'R73.standardChain_injective_of_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SupportGroupingProgress.lean:86:0: 'R73.mem_supportPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SupportGroupingProgress.lean:87:0: 'R73.supportCount_le_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SupportGroupingProgress.lean:88:0: 'R73.supportProb_le_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [21/36] Replayed CentralProgress
+info: ././././CentralProgress.lean:63:0: 'R73.centralRatio_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CentralProgress.lean:64:0: 'R73.centralRatio_sq_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [22/36] Replayed PointMassProgress
+info: ././././PointMassProgress.lean:79:0: 'R73.choose_le_twice_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././PointMassProgress.lean:80:0: 'R73.choose_sq_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././PointMassProgress.lean:81:0: 'R73.gapMass_sq_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././PointMassProgress.lean:82:0: 'R73.gapMass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [23/36] Replayed VandermondeProgress
+info: ././././VandermondeProgress.lean:34:0: 'R73.choose_sq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././VandermondeProgress.lean:35:0: 'R73.gapMass_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././VandermondeProgress.lean:36:0: 'R73.gapMass_total_padded' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [24/36] Replayed ConvolutionProgress
+info: ././././ConvolutionProgress.lean:76:0: 'R73.gapMass_total_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ConvolutionProgress.lean:77:0: 'R73.gapMass_atMost_one_summand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ConvolutionProgress.lean:78:0: 'R73.gapConvolution_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [25/36] Replayed LargestGapProgress
+info: ././././LargestGapProgress.lean:59:0: 'R73.gapConvolution_largest_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././LargestGapProgress.lean:60:0: 'R73.gapWeight_eq_convolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././LargestGapProgress.lean:61:0: 'R73.gapWeight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [26/36] Replayed InterlaceWeightProgress
+info: ././././InterlaceWeightProgress.lean:100:0: 'R73.interlaceWeight_le_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././InterlaceWeightProgress.lean:101:0: 'R73.profileWeight_le_centralProfiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [27/36] Replayed CoeffProgress
+info: ././././CoeffProgress.lean:62:0: 'R73.coefConv_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CoeffProgress.lean:162:0: 'R73.coef_recurrence_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CoeffProgress.lean:163:0: 'R73.centralRatio_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CoeffProgress.lean:164:0: 'R73.centralCoeffs_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CoeffProgress.lean:165:0: 'R73.centralCoeffs_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CoeffProgress.lean:166:0: 'R73.choose_coef_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CoeffProgress.lean:167:0: 'R73.centralRatio_pos'' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CoeffProgress.lean:168:0: 'R73.centralCoeffs_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CoeffProgress.lean:169:0: 'R73.centralCoeffs_halfInteger' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CoeffProgress.lean:256:0: 'R73.centralRatio_sq_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CoeffProgress.lean:257:0: 'R73.centralRatio_sq_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CoeffProgress.lean:258:0: 'R73.choose_mul_factorial_le_pow_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CoeffProgress.lean:259:0: 'R73.centralCoeffs_integer_sq_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CoeffProgress.lean:260:0: 'R73.centralCoeffs_halfInteger_sq_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CoeffProgress.lean:261:0: 'R73.centralCoeffs_halfInteger_sq_bound_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CoeffProgress.lean:343:0: 'R73.centralProfilesPadded_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CoeffProgress.lean:344:0: 'R73.centralProfilesPadded_eq_coeffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CoeffProgress.lean:345:0: 'R73.centralProfiles_eq_coeffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CoeffProgress.lean:414:0: 'R73.centralProfiles_sq_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CoeffProgress.lean:415:0: 'R73.interlaceWeight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CoeffProgress.lean:416:0: 'R73.interlaceWeight_sq_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [28/36] Replayed NormalizationProgress
+info: ././././NormalizationProgress.lean:105:0: 'R73.normalized_overlap_term_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././NormalizationProgress.lean:106:0: 'R73.normalized_overlap_term_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././NormalizationProgress.lean:107:0: 'R73.desc_overlap_mul_le' depends on axioms: [propext, Quot.sound]
+info: ././././NormalizationProgress.lean:108:0: 'R73.desc_overlap_ratio_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././NormalizationProgress.lean:109:0: 'R73.desc_overlap_ratio_le_two_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [29/36] Replayed NormalizedWindowProgress
+info: ././././NormalizedWindowProgress.lean:130:0: 'R73.central_inv_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././NormalizedWindowProgress.lean:131:0: 'R73.normalized_overlap_le_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././NormalizedWindowProgress.lean:132:0: 'R73.normalized_overlap_from_sq_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [30/36] Replayed Overlap97
+info: ././././Overlap97.lean:105:0: 'Overlap97.odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Overlap97.lean:106:0: 'Overlap97.even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Overlap97.lean:107:0: 'Overlap97.finite_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Overlap97.lean:108:0: 'Overlap97.eventually_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [31/36] Replayed EnvelopeBridgeProgress
+info: ././././EnvelopeBridgeProgress.lean:104:0: 'R73.actual_normalized_overlap_le_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././EnvelopeBridgeProgress.lean:105:0: 'R73.finite_overlap_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././EnvelopeBridgeProgress.lean:106:0: 'R73.envelope_of_grouped_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././EnvelopeBridgeProgress.lean:107:0: 'R73.smallMoment_of_grouped_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././EnvelopeBridgeProgress.lean:108:0: 'R73.windowMoment_of_grouped_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././EnvelopeBridgeProgress.lean:109:0: 'R73.weak_iff_of_grouped_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././EnvelopeBridgeProgress.lean:110:0: 'R73.zero_iff_of_grouped_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [32/36] Replayed GlobalGroupingProgress
+info: ././././GlobalGroupingProgress.lean:119:0: 'R73.overlapSum_eq_pairSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GlobalGroupingProgress.lean:120:0: 'R73.overlapPair_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GlobalGroupingProgress.lean:121:0: 'R73.layer_union_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GlobalGroupingProgress.lean:122:0: 'R73.overlapLayer_le_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GlobalGroupingProgress.lean:123:0: 'R73.overlapSum_le_groupedCanonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GlobalGroupingProgress.lean:124:0: 'R73.overlapSum_le_groupedInterlace_of_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [33/36] Replayed PipelineBridge
+info: ././././PipelineBridge.lean:33:0: 'R73.groupedOverlap_of_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././PipelineBridge.lean:34:0: 'R73.smallMoment_of_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././PipelineBridge.lean:35:0: 'R73.windowMoment_of_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././PipelineBridge.lean:36:0: 'R73.weak_iff_of_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././PipelineBridge.lean:37:0: 'R73.zero_iff_of_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././PipelineBridge.lean:38:0: R73.weak_iff_of_canonical (h : CanonicalInterlaceBound) {K : ℕ → ℕ} (hk : ∀ᶠ (n : ℕ) in atTop, 0 < K n ∧ K n ≤ n) :
+  NormalizedConvergence K 1 ↔ Tendsto (fun n => scale n (K n)) atTop (𝓝 0)
+info: ././././PipelineBridge.lean:39:0: R73.zero_iff_of_canonical (h : CanonicalInterlaceBound) {K : ℕ → ℕ} (hk : ∀ᶠ (n : ℕ) in atTop, 0 < K n ∧ K n ≤ n) :
+  NormalizedConvergence K 0 ↔ Tendsto (fun n => scale n (K n)) atTop atTop
+ℹ [34/36] Built CanonicalGrouping
+info: ././././CanonicalGrouping.lean:149:0: 'R73Nibelungen.canonicalChainSum_le_interlaceWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CanonicalGrouping.lean:150:0: 'R73Nibelungen.standardPairCount_le_signature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CanonicalGrouping.lean:151:0: 'R73Nibelungen.sum_gap_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CanonicalGrouping.lean:152:0: 'R73Nibelungen.profile_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [35/36] Built FullMomentThreshold
+info: ././././FullMomentThreshold.lean:31:0: 'R73.canonical_interlace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././FullMomentThreshold.lean:32:0: 'R73.smallMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././FullMomentThreshold.lean:33:0: 'R73.windowMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././FullMomentThreshold.lean:34:0: 'R73.weak_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././FullMomentThreshold.lean:35:0: 'R73.zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././FullMomentThreshold.lean:36:0: R73.smallMoment {K : ℕ → ℕ} (hk : ∀ᶠ (n : ℕ) in atTop, 0 < K n ∧ K n ≤ n) : SmallMoment K
+info: ././././FullMomentThreshold.lean:37:0: R73.windowMoment {K : ℕ → ℕ} (hk : ∀ᶠ (n : ℕ) in atTop, 0 < K n ∧ K n ≤ n) : WindowMoment K
+info: ././././FullMomentThreshold.lean:38:0: R73.weak_iff {K : ℕ → ℕ} (hk : ∀ᶠ (n : ℕ) in atTop, 0 < K n ∧ K n ≤ n) :
+  NormalizedConvergence K 1 ↔ Tendsto (fun n => scale n (K n)) atTop (𝓝 0)
+info: ././././FullMomentThreshold.lean:39:0: R73.zero_iff {K : ℕ → ℕ} (hk : ∀ᶠ (n : ℕ) in atTop, 0 < K n ∧ K n ≤ n) :
+  NormalizedConvergence K 0 ↔ Tendsto (fun n => scale n (K n)) atTop atTop
+Build completed successfully.

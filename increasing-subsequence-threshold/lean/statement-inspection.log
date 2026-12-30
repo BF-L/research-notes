@@ -1,0 +1,11 @@
+'R73.canonical_interlace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R73.smallMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R73.windowMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R73.weak_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R73.zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+R73.smallMoment {K : ℕ → ℕ} (hk : ∀ᶠ (n : ℕ) in atTop, 0 < K n ∧ K n ≤ n) : SmallMoment K
+R73.windowMoment {K : ℕ → ℕ} (hk : ∀ᶠ (n : ℕ) in atTop, 0 < K n ∧ K n ≤ n) : WindowMoment K
+R73.weak_iff {K : ℕ → ℕ} (hk : ∀ᶠ (n : ℕ) in atTop, 0 < K n ∧ K n ≤ n) :
+  NormalizedConvergence K 1 ↔ Tendsto (fun n => scale n (K n)) atTop (𝓝 0)
+R73.zero_iff {K : ℕ → ℕ} (hk : ∀ᶠ (n : ℕ) in atTop, 0 < K n ∧ K n ≤ n) :
+  NormalizedConvergence K 0 ↔ Tendsto (fun n => scale n (K n)) atTop atTop

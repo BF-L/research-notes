@@ -4,7 +4,19 @@ Research note R73 · 29 December 2026 (UTC) · AI-assisted work, released for in
 
 ## Lean 4 verification
 
-The [reproducible Lean 4 artifact](lean/README.md) includes nine compiled modules, the verification log and toolchain instructions. The two new directions (weak-law necessity and supercritical separation) are kernel-checked without external moment hypotheses. The complete equivalences are checked as explicit conditional statements using Pinsky's published moment estimates, which are not formalized here. See [Public.lean](lean/Public.lean) for formal statements.
+The updated [reproducible Lean 4 artifact](lean/README.md) now includes all 34 proof modules, a pinned toolchain, a SHA-256 source manifest and clean-build logs. Both Pinsky second-moment inputs are proved within Lean. In [FullMomentThreshold.lean](lean/FullMomentThreshold.lean), `R73.smallMoment`, `R73.windowMoment`, `R73.weak_iff` and `R73.zero_iff` require only the eventual admissibility of the sequence # Sharp weak-law threshold for increasing subsequences of random permutations
+
+Research note R73 · 29 December 2026 (UTC) · AI-assisted work, released for independent verification. Repository maintainer: LBF.
+
+## Lean 4 verification
+
+K`$ (# Sharp weak-law threshold for increasing subsequences of random permutations
+
+Research note R73 · 29 December 2026 (UTC) · AI-assisted work, released for independent verification. Repository maintainer: LBF.
+
+## Lean 4 verification
+
+0<K(n)\le n`$); no additional moment or grouping assumptions remain. Two clean replays of the exact proof sources completed `lake build` successfully with all 34 proof modules, 186 build axiom reports, and five final axiom reports; only standard Lean axioms occur. This confirms the two equivalences stated below, not external peer review or a priority claim.
 
 ## Result
 
