@@ -1,0 +1,9 @@
+D2.lean:36:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+AttnProbes.responseFlip {M : ℝ} (F : TwoHead M) (hM : 0 < M) {t : ℝ} (ht : 0 < t) :
+  (F.flip hM).response t = 1 - F.response t⁻¹
+'AttnProbes.responseFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+AttnProbes.gapFlip {M : ℝ} (F G : TwoHead M) (hM : 0 < M) {t : ℝ} (ht : 0 < t) :
+  |(F.flip hM).response t - (G.flip hM).response t| = |F.response t⁻¹ - G.response t⁻¹|
+'AttnProbes.gapFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

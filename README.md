@@ -8,6 +8,7 @@ AI 辅助数学研究与可复现计算实验。欢迎独立核查、纠错及�
 
 | Topic | Candidate result | Materials |
 | --- | --- | --- |
+| **Mathematical information / idealized attention** | Noisy two-head response probing: matching static three/four and adaptive three query orders | [H2 candidate proof and partial Lean verification](two-head-noisy-probes/) |
 | **Probability theory** | Sharp weak-law threshold for increasing subsequences of random permutations; complete supercritical separation | [R73 theorem and proof](increasing-subsequence-threshold/) |
 | **Matrix theory** | A real doubly stochastic spectrum of order six with no symmetric nonnegative realization | [Project and proof](doubly-stochastic-spectrum-6/) · [Check](doubly-stochastic-spectrum-6/check_six.py) |
 | **Algebraic combinatorics** | Dowling geometries: a sign-free counting rule for ordinary inverse Kazhdan–Lusztig coefficients | [Project](dowling-ikl/) · [PDF](dowling-ikl/Dowling-IKL.pdf) · [Check](dowling-ikl/verify.py) |

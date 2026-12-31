@@ -1,0 +1,5 @@
+'AttnProbes.clearedPerturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AttnProbes.lagrangeMinusOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AttnProbes.rationalNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AttnProbes.midpointNoise' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

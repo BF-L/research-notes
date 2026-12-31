@@ -1,0 +1,6 @@
+AttnProbes.pairLossAt.{u_1} {α : Type u_1} (f g a : α → ℝ) (x : α) (δ L₁ L₂ : ℝ) (sep : δ ≤ |f x - g x|)
+  (left : |f x - a x| ≤ L₁) (right : |g x - a x| ≤ L₂) : δ ≤ L₁ + L₂
+'AttnProbes.pairLossAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+AttnProbes.pairedRiskBound {δ mass R : ℝ} (integrated : mass * δ ≤ R + R) : mass * δ / 2 ≤ R
+'AttnProbes.pairedRiskBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

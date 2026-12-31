@@ -1,0 +1,4 @@
+'AttnProbes.avoidTwoRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+AttnProbes.avoidTwoRoots (M u v : ℝ) (hM : 0 < M) (_hu : 0 < u) (_hv : 0 < v) :
+  ∃ k, (k = 1 ∨ k = 2 ∨ k = 4) ∧ (M + u) / 6 ≤ |k * M - u| ∧ (M + v) / 6 ≤ |k * M - v|
+exit=0

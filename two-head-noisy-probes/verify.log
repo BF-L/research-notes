@@ -1,0 +1,5 @@
+PASS symbolic perturbation identity; residual has 0 monomials
+PASS interpolation basis (-1)^d for d=0,1,2: 1,-1,1
+PASS box |W+1| <= 114/1024, Q(-1) >= 38/32, Q(-4) >= 35/32, Q(3) <= 940/32
+PASS sign-normalized direction < 20; box step 1/1280; three-probe noise factor 1/50
+PASS Lagrange coefficient budget 17; evaluation separation denominator 15300

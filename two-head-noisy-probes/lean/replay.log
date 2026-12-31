@@ -1,0 +1,28 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+D5.lean: OK
+D2.lean: OK
+PairLoss.lean: OK
+Algebra.lean: OK
+ExponentVertices.lean: OK
+'AttnProbes.avoidTwoRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+AttnProbes.avoidTwoRoots (M u v : ℝ) (hM : 0 < M) (_hu : 0 < u) (_hv : 0 < v) :
+  ∃ k, (k = 1 ∨ k = 2 ∨ k = 4) ∧ (M + u) / 6 ≤ |k * M - u| ∧ (M + v) / 6 ≤ |k * M - v|
+D2.lean:36:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+AttnProbes.responseFlip {M : ℝ} (F : TwoHead M) (hM : 0 < M) {t : ℝ} (ht : 0 < t) :
+  (F.flip hM).response t = 1 - F.response t⁻¹
+'AttnProbes.responseFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+AttnProbes.gapFlip {M : ℝ} (F G : TwoHead M) (hM : 0 < M) {t : ℝ} (ht : 0 < t) :
+  |(F.flip hM).response t - (G.flip hM).response t| = |F.response t⁻¹ - G.response t⁻¹|
+'AttnProbes.gapFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+AttnProbes.pairLossAt.{u_1} {α : Type u_1} (f g a : α → ℝ) (x : α) (δ L₁ L₂ : ℝ) (sep : δ ≤ |f x - g x|)
+  (left : |f x - a x| ≤ L₁) (right : |g x - a x| ≤ L₂) : δ ≤ L₁ + L₂
+'AttnProbes.pairLossAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+AttnProbes.pairedRiskBound {δ mass R : ℝ} (integrated : mass * δ ≤ R + R) : mass * δ / 2 ≤ R
+'AttnProbes.pairedRiskBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AttnProbes.clearedPerturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AttnProbes.lagrangeMinusOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AttnProbes.rationalNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AttnProbes.midpointNoise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AttnProbes.exponentVertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: five modules, ten reported theorem axiom checks
