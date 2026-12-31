@@ -29,6 +29,7 @@ AI 辅助数学研究与可复现计算实验。欢迎独立核查、纠错及�
 | **Discrete geometry** | Sorted projections of four and five points: candidate exact generic direction bounds | [Project](sorted-projections-45/) · [PDF](sorted-projections-45/proof.pdf) · [Check](sorted-projections-45/check.cpp) |
 | **Graph theory** | Triangle-free rectangle intersection graph requiring six colors, using 3,598 rectangles | [Project](rectangle-coloring/) · [Note](rectangle-coloring/NOTE.md) · [Check](rectangle-coloring/check.py) |
 | **Combinatorial optimization / submodularity** | Exact pairwise-independent gap 288/209 for a specified 12-item coverage instance | [G10 proof, Lean source and checks](pairwise-independent-coverage-gap/) |
+| **Extremal combinatorics / Ulam metric** | Explicit quartic sufficient threshold for the diametric theorem and its equality families | [G13 theorem and full Lean proof](ulam-diameter/) |
 
 ### Linear algebra & matrix theory · 线性代数与矩阵论
 
