@@ -4,19 +4,42 @@ AI-assisted mathematical research notes and reproducible computational experimen
 
 AI 辅助数学研究与可复现计算实验。欢迎独立核查、纠错及相关文献线索。
 
-## Research index · 成果目录
+## Research index by field · 按领域分类
+
+### Probability & statistics · 概率与统计
+
+| Topic | Candidate result | Materials |
+| --- | --- | --- |
+| **Probability theory** | Sharp weak-law threshold for increasing subsequences of random permutations; complete supercritical separation | [R73 theorem and proof](increasing-subsequence-threshold/) |
+| **Mathematical statistics** | Increasing independent e-mergers outside generalized martingale domination (candidate answer to Q3) | [All-K strong theorem and full Lean verification](independent-e-mergers/) |
+
+### Quantum information & spectral graph theory · 量子信息与谱图论
 
 | Topic | Candidate result | Materials |
 | --- | --- | --- |
 | **Quantum walks / spectral graph theory** | Candidate unicyclic PST inverse constructions for all four- and five-frequency layers and two specified six-frequency families | [Proof notes and regression checks](unicyclic-perfect-state-transfer/) |
 | **Quantum graph theory** | Candidate exact quantum chromatic number of ternary Hamming graphs at the critical distance (all admissible lengths) | [Proof and regression check](ternary-hamming-quantum-coloring/) |
-| **Mathematical statistics** | Increasing independent e-mergers outside generalized martingale domination (candidate answer to Q3) | [All-K strong theorem and full Lean verification](independent-e-mergers/) |
-| **Mathematical information / idealized attention** | Noisy two-head response probing: matching static three/four and adaptive three query orders | [H2 candidate proof and partial Lean verification](two-head-noisy-probes/) |
-| **Probability theory** | Sharp weak-law threshold for increasing subsequences of random permutations; complete supercritical separation | [R73 theorem and proof](increasing-subsequence-threshold/) |
-| **Matrix theory** | A real doubly stochastic spectrum of order six with no symmetric nonnegative realization | [Project and proof](doubly-stochastic-spectrum-6/) · [Check](doubly-stochastic-spectrum-6/check_six.py) |
-| **Algebraic combinatorics** | Dowling geometries: a sign-free counting rule for ordinary inverse Kazhdan–Lusztig coefficients | [Project](dowling-ikl/) · [PDF](dowling-ikl/Dowling-IKL.pdf) · [Check](dowling-ikl/verify.py) |
+
+### Combinatorics & discrete geometry · 组合与离散几何
+
+| Topic | Candidate result | Materials |
+| --- | --- | --- |
+| **Algebraic combinatorics** | Dowling geometries: a sign-free counting rule (the authors reported an earlier independent solution) | [Project](dowling-ikl/) · [PDF](dowling-ikl/Dowling-IKL.pdf) · [Check](dowling-ikl/verify.py) |
 | **Discrete geometry** | Sorted projections of four and five points: candidate exact generic direction bounds | [Project](sorted-projections-45/) · [PDF](sorted-projections-45/proof.pdf) · [Check](sorted-projections-45/check.cpp) |
 | **Graph theory** | Triangle-free rectangle intersection graph requiring six colors, using 3,598 rectangles | [Project](rectangle-coloring/) · [Note](rectangle-coloring/NOTE.md) · [Check](rectangle-coloring/check.py) |
+| **Combinatorial optimization / submodularity** | Exact pairwise-independent gap 288/209 for a specified 12-item coverage instance | [G10 proof, Lean source and checks](pairwise-independent-coverage-gap/) |
+
+### Linear algebra & matrix theory · 线性代数与矩阵论
+
+| Topic | Candidate result | Materials |
+| --- | --- | --- |
+| **Matrix theory** | A real doubly stochastic spectrum of order six with no symmetric nonnegative realization | [Project and proof](doubly-stochastic-spectrum-6/) · [Check](doubly-stochastic-spectrum-6/check_six.py) |
+
+### AI & mathematical information · AI 与数学信息
+
+| Topic | Candidate result | Materials |
+| --- | --- | --- |
+| **Mathematical information / idealized attention** | Noisy two-head response probing: matching static three/four and adaptive three query orders | [H2 candidate proof and partial Lean verification](two-head-noisy-probes/) |
 
 Each project has its own README, supporting material, reproducibility instructions and license. The original rectangle project has moved into [rectangle-coloring](rectangle-coloring/); its [previous version](https://github.com/BF-L/research-notes/tree/f53e874e10dcf309a876cfa0ec09af0407e71e0f) remains available in the commit history.
 
