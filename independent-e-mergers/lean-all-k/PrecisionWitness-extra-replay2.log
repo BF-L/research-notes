@@ -1,0 +1,8 @@
+'P6AllK.fourSum_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6AllK.vecSum_eq_sumWords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6AllK.uniform_strict_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6AllK.uniform_refs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6AllK.raw_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6AllK.normalized_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6AllK.qExpect_vecSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6AllK.chosenF_not_precise' depends on axioms: [propext, Classical.choice, Quot.sound]

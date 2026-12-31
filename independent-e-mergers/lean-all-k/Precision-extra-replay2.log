@@ -1,0 +1,41 @@
+Precision.lean:12:0: warning: automatically included section variable(s) unused in theorem 'P6AllK.Precision.positive_extend':
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Precision.lean:108:0: warning: automatically included section variable(s) unused in theorem 'P6AllK.Precision.ex_add':
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Precision.lean:115:0: warning: automatically included section variable(s) unused in theorem 'P6AllK.Precision.ex_mul':
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Precision.lean:142:0: warning: automatically included section variable(s) unused in theorem 'P6AllK.Precision.vec_add':
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Precision.lean:148:0: warning: automatically included section variable(s) unused in theorem 'P6AllK.Precision.vec_mul':
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Precision.lean:169:0: warning: automatically included section variable(s) unused in theorem 'P6AllK.Precision.vec_congr':
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Precision.lean:250:0: warning: automatically included section variable(s) unused in theorem 'P6AllK.Precision.prodExpect_one':
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'P6AllK.Precision.prodExpect_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6AllK.Precision.precise_mixture_expectation_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6AllK.Precision.positive_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6AllK.Precision.correction_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6AllK.Precision.proj_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6AllK.Precision.conditional_annihilation' depends on axioms: [propext, Classical.choice, Quot.sound]

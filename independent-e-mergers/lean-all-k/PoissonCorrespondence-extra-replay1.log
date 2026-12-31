@@ -1,0 +1,6 @@
+'P6AllK.capProduct_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6AllK.capProduct_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6AllK.capProduct_linear_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6AllK.smooth_gridExpect_capProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6AllK.capProduct_congr_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6AllK.smoothF_is_capProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
