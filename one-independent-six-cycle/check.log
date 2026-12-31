@@ -1,0 +1,32 @@
+Lean 4.24.0 / mathlib v4.24.0 (f897ebcf72cd16f89ab4577d0c826cd14afaafc7)
+R079.lean: lean -M 3500 -j 1 -s 65536 -o R079.olean R079.lean
+'R079.cert1Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R079.cert2Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R079.equalMarginalBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R079.uniformLowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R079.strictInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R079.strictAtThreeQuarters' depends on axioms: [propext, Classical.choice, Quot.sound]
+CORE_EXIT=0
+
+R079Bridge.lean: lean -M 3000 -j 1 -s 65536 -o R079Bridge.olean R079Bridge.lean
+R079Bridge.lean:34:12: warning: This simp argument is unused:
+  Finset.forall_mem_insert
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵i̵n̵s̵e̵t̵.̵f̵o̵r̵a̵l̵l̵_̵m̵e̵m̵_̵i̵n̵s̵e̵r̵t̵,̵h̵s̵i̵,̵h̵B̵,̵X̵]̵[̲h̲s̲i̲,̲ ̲h̲B̲,̲ ̲X̲]̲ at ih ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+R079Bridge.lean:55:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'R079.tableInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R079.tableAtThreeQuarters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R079.infimumStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+BRIDGE_EXIT=0
+
+R079Graph.lean: lean -M 2750 -j 1 -s 65536 -o R079Graph.olean R079Graph.lean
+'R079.connected_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R079.tableGraphInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R079.graphInfimumStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R079.graphAtThreeQuarters' depends on axioms: [propext, Classical.choice, Quot.sound]
+GRAPH_FINAL_EXIT=0
