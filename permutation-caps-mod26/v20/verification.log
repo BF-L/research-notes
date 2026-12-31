@@ -1,0 +1,59 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+ff406583eec18ff2859db78c158132540c9ea4e304eede372a330018702260d6  Reduction20.lean
+Cap26.reduce20 (h6 : ¬Marked 6 5 5 5) (h7 : ¬Marked 7 5 4 5) (h8 : ¬Marked 7 4 4 6) {l : List Pt} (h : Cap l) :
+  l.length ≤ 20
+'Cap26.reduce20' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+Cap26.conditional20 (r6 : Reject6) (r7 : Reject7) {l : List Pt} (h : Cap l) : l.length ≤ 20
+'Cap26.conditional20' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+exit_code=0
+
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+c766a5574d796e46357a66ccbca1e770a2d54a861032e87c559d41aef904e777  Finite20.lean
+Finite20.lean:68:10: warning: This simp argument is unused:
+  e
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵e̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Cap26Finite22.reject_13_12_12' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Cap26Finite22.reject_12_12_11_marked' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+exit_code=0
+
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+5bddb19a093d820286b5d2582f35ce2069d97acc903d6b6d80f9c5da22fd6b66  Final20.lean
+Cap26.permutation_cap_le20 {l : List Pt} (h : Cap l) : l.length ≤ 20
+'Cap26.permutation_cap_le20' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+exit_code=0
+
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+74bf817cf6594a4ce4f7b6aeb20c614f651b84989ce2ac24053bde41ae2ef5bd  Check20.lean
+def Cap26.Cap : List Cap26.Pt → Prop :=
+fun l =>
+  l.Nodup ∧
+    (∀ p ∈ l, ∀ q ∈ l, p ≠ q → p.1 ≠ q.1 ∧ p.2 ≠ q.2) ∧
+      ∀ p ∈ l, ∀ q ∈ l, ∀ r ∈ l, p ≠ q → p ≠ r → q ≠ r → ¬Cap26.aligned p q r
+def Cap26.aligned : Cap26.Pt → Cap26.Pt → Cap26.Pt → Prop :=
+fun p q r =>
+  ∃ x y a b,
+    (a.gcd b).gcd 26 = 1 ∧
+      ∀ (u : Cap26.Pt), u = p ∨ u = q ∨ u = r → ∃ t, (x + t * a) % 26 = ↑u.1 ∧ (y + t * b) % 26 = ↑u.2
+Cap26.permutation_cap_le20 {l : List Cap26.Pt} (h : Cap26.Cap l) : l.length ≤ 20
+'Cap26.permutation_cap_le20' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+exit_code=0

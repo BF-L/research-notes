@@ -1,6 +1,6 @@
 # Permutation caps modulo 26 have at most 22 points
 
-**Latest result (2027-01-01):** [Version 21](v21/) improves the bound to **18 ≤ σ(26) ≤ 21**, with a fully checked three-module Lean proof and independent clean replay. The previous bound 22 and its certificate below remain available for historical comparison.
+**Latest result (2027-01-01):** [Version 20](v20/) improves the bound to **18 ≤ σ(26) ≤ 20**, with a fully checked seven-module Lean project and independent clean replay. [Version 21](v21/) and the previous bound 22 below remain available for historical comparison.
 
 Let σ(26) be the largest size of a subset of (ℤ/26ℤ)² whose two coordinate projections are each injective and with no three distinct points on one line. Lines are translates of cyclic subgroups with generator (a,b) satisfying gcd(a,b,26)=1. Kurz [1, Table 7] records 18 ≤ σ(26) ≤ 24. We prove σ(26) ≤ 22. We use the previously recorded lower bound only for context. The exact value remains undetermined by this argument.
 

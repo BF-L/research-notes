@@ -1,0 +1,35 @@
+audit_dir=<FRESH_DIR>
+external_lean_path=<MATHLIB_AND_DEPENDENCY_CACHE>
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Cap26.lean: OK
+Residual.lean: OK
+Final.lean: OK
+Reduction20.lean: OK
+Finite20.lean: OK
+Final20.lean: OK
+Check20.lean: OK
+189dcf64c401e024b33496e13e795de694748a97b51ea99f8a128192e2eff58a  Cap26.lean
+74bf817cf6594a4ce4f7b6aeb20c614f651b84989ce2ac24053bde41ae2ef5bd  Check20.lean
+a79e7322cd900dddf13209d3c14b173efec81f02769204331f244c0cc1590d1a  Final.lean
+5bddb19a093d820286b5d2582f35ce2069d97acc903d6b6d80f9c5da22fd6b66  Final20.lean
+c766a5574d796e46357a66ccbca1e770a2d54a861032e87c559d41aef904e777  Finite20.lean
+ff406583eec18ff2859db78c158132540c9ea4e304eede372a330018702260d6  Reduction20.lean
+ae106f94a0959a36eec9f18eb0819dbff7d6db8df3e9e276a4bf5685ab4d1d5a  Residual.lean
+Cap26.exit_code=0
+Residual.exit_code=0
+Final.exit_code=0
+Reduction20.exit_code=0
+Finite20.exit_code=0
+Final20.exit_code=0
+Check20.exit_code=0
+Invoke20.exit_code=0
+42779d67b81608af8a12aa4328d2ab47ca201925b3b2bd68369587b5340bb434  <MATHLIB>/lean-toolchain
+d1208145605d20579ecc91977126e7647e0216a3f7b7d2b9a55d33d040bcd0b8  <MATHLIB>/lake-manifest.json
+leanprover/lean4:v4.24.0
+Cap26.permutation_cap_le20 {l : List Cap26.Pt} (h : Cap26.Cap l) : l.length ≤ 20
+'Cap26.permutation_cap_le20' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+Invoke20.exit_code=0
