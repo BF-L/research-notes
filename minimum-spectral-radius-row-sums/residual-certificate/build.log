@@ -1,0 +1,30 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'Residual42.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residual42.abel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residual42.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residual42.oneSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residual42.whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+Residual42 exit 0
+Matrix43.lean:35:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Matrix43.lean:35:6: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Residual42.residualBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residual42.matrixBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Matrix43 exit 0
+Residual43.lean:20:43: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Residual43.lean:20:43: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Residual43.up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residual43.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residual43.prefixNec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residual43.allBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residual43.optimum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Residual43 exit 0
+'Residual43.optimum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check exit 0

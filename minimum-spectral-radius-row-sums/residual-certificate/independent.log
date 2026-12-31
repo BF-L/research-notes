@@ -1,0 +1,47 @@
+f9833f8d5240283ab1efc4f19860e1af2f5b59f3659e837601674a63aa96acdc  Residual43-private.zip
+Check.lean: OK
+Matrix43.lean: OK
+Residual42.lean: OK
+Residual43.lean: OK
+build.sh: OK
+lean-toolchain: OK
+lake-manifest.json: OK
+build.log: OK
+README.txt: OK
+manifests-match
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+<FRESH_PROJECT_AND_MATHLIB_PATHS>
+5775c4fb399f9bfcb967b5711960914eb38bb96c7fc055fc456c1cd4c6cb61fe  Independent45.lean
+13131b403cd23c87f194da80b8c21c8a9901caa666e07d96e28c5a81a11b9bbf  Matrix43.lean
+3b3cfe1a221102f53c6951c392c4138c6ef0a88acf2ac64a14efa2d966438485  Residual42.lean
+9d8b69ee7f8b9c4f6484f5dc5f8b42aadaf694c08f4887416abe8251d88ce41d  Residual43.lean
+'Residual42.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residual42.abel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residual42.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residual42.oneSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residual42.whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+Residual42 exit=0
+Matrix43.lean:35:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Matrix43.lean:35:6: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Residual42.residualBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residual42.matrixBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Matrix43 exit=0
+Residual43.lean:20:43: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Residual43.lean:20:43: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Residual43.up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residual43.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residual43.prefixNec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residual43.allBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residual43.optimum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Residual43 exit=0
+'Residual43.optimum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'invoke45' depends on axioms: [propext, Classical.choice, Quot.sound]
+Independent45 exit=0
