@@ -1,6 +1,6 @@
 # Increasing mergers of independent e-values beyond generalized martingale mergers
 
-**AI-assisted candidate research note, 31 December 2026.** The full mathematical argument is available in the [manuscript (PDF)](Increasing-mergers.pdf) and [LaTeX source](Increasing-mergers.tex). This is a working note released for independent checking, not a peer-reviewed publication. Only the finite core has been formally checked; no claim of global priority or complete Lean verification is made. LBF is the repository maintainer.
+**AI-assisted candidate research note, 31 December 2026.** The full mathematical argument is available in the [manuscript (PDF)](Increasing-mergers.pdf) and [LaTeX source](Increasing-mergers.tex). This is a working note released for independent checking, not a peer-reviewed publication. The original Question 3 now has a complete machine-checked two-input counterexample in the [Lean supplement](lean-q3/). The stronger all-K, strictly increasing entire-function theorem in the manuscript is not yet fully formalized. No claim of global priority is made. LBF is the repository maintainer.
 
 ## Problem and candidate result
 
@@ -36,11 +36,12 @@ F_0(x,y)=\frac{3(x+y)+W(x,y)}{6+8/9}.
 
 The linear term makes every adjacent grid slope positive, and the independent-input expectation bound gives validity after raising means to one. Under Q, the bonus is always one and both coordinate means are one, so the grid payoff has expectation 63/62 > 1. This separates it from all generalized martingale mergers. Q is used only as a separating law, not as an independent input law for validity.
 
-The manuscript gives the general-K construction through a parity (CHSH-type) obstruction, extends the grid payoff by multilinear interpolation and capping, then uses Poisson smoothing to obtain strict increase and analyticity on the required continuous domain. The smoothing loss is bounded explicitly. These extensions and the final theorem still require complete machine verification.
+The manuscript gives the general-K construction through a parity (CHSH-type) obstruction, extends the grid payoff by multilinear interpolation and capping, then uses Poisson smoothing to obtain strict increase and analyticity on the required continuous domain. The smoothing loss is bounded explicitly. The stronger extensions and the final all-K theorem still require complete machine verification. The Lean supplement proves a continuous, coordinatewise nondecreasing two-input counterexample directly, without the Poisson smoothing step.
 
 ## Verification and limits
 
-- [Partial Lean verification](lean/README.md): three modules, 15 axiom reports, two successful compiler runs each. The complete original problem and strengthening have not yet been formalized.
+- [Complete Lean proof of the minimal Q3 counterexample](lean-q3/README.md): six modules, two clean successful replays with 55 axiom reports each; no sorryAx, only foundational axioms. The main theorem is [`Q3_negative_K2_universal_final`](lean-q3/Q3Counterexample.lean), proving a single valid increasing independent e-merging function on arbitrary probability spaces that is not dominated by any generalized martingale merger in equation (22). See the original-question correspondence checklist and replay instructions.
+- [Earlier finite-core verification](lean/README.md) is preserved for comparison. The stronger K≥3, strict monotonicity and entire-function claims remain prose results pending full mechanization.
 - [Explicit finite-core addendum](finite-core.md): constructive convex decomposition and exact two-input payoff certificate; [independent exact arithmetic checker](check.py).
 - The bound F < 2 prevents rejection at conventional levels α ≤ 1/2 using a threshold 1/α. No practical power advantage, resolution of Q1/Q2/Q4, or journal acceptance is claimed.
 - No global originality claim; a limited literature search found no direct matching result, and expert review is pending. Corrections and references are welcome.

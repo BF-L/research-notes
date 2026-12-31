@@ -1,0 +1,68 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+c44e0c8ee63ca166450922a373c7409c5d26b00b
+'IncreasingMergers.nonnegativeGridMass' does not depend on any axioms
+'IncreasingMergers.gridMass' depends on axioms: [propext]
+'IncreasingMergers.conditionalMeanRows' depends on axioms: [propext]
+'IncreasingMergers.conditionalMeanCols' depends on axioms: [propext]
+'IncreasingMergers.gridPayoff' depends on axioms: [propext]
+'IncreasingMergers.positivePayoffGap' does not depend on any axioms
+'IncreasingMergers.noFourParityEquations' does not depend on any axioms
+'IncreasingMergers.productBoundFromFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BettingWitness.fair_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BettingWitness.fair_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BettingWitness.fair_strategy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridValidity.two_grid_payoff_submean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridValidity.linear_submean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridValidity.convex_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridValidity.positive_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridValidity.linear_validity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridValidity.two_grid_bonus_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousGrid.cum_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousGrid.hats_by_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousGrid.interp_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousGrid.interp_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousGrid.payoff_monotone_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousGrid.payoff_monotone_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousGrid.interp_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousGrid.payoff_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousGrid.F0_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousGrid.F0_no_domination' depends on axioms: [propext, Classical.choice, Quot.sound]
+ProbabilityGrid.lean:68:0: warning: automatically included section variable(s) unused in theorem 'P6ProbabilityGrid.marginal_nonneg':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'P6ProbabilityGrid.measurable_hat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6ProbabilityGrid.hat_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6ProbabilityGrid.hat_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6ProbabilityGrid.marginal_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6ProbabilityGrid.marginal_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6ProbabilityGrid.marginal_submean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6ProbabilityGrid.hat_product_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6ProbabilityGrid.integral_hat_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6ProbabilityGrid.payoff_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6ProbabilityGrid.payoff_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6ProbabilityGrid.integral_payoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6ProbabilityGrid.F0_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q3Counterexample.lean:57:0: warning: automatically included section variable(s) unused in theorem 'Q3Counterexample.choice_bound':
+  [MeasurableSpace Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Ω] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Q3Counterexample.F0_evariable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.F0_valid_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.Q3_negative_K2_universal_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.merger22_fair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.F0_not_dominated_by_merger22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.F0_borel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.F0_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.F0_increasing_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.F0_increasing_y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.Q3_negative_K2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.qexpect_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.terminal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.choice_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.pts_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.mixture_fair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.F0_not_dominated_by_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+All six modules compiled.

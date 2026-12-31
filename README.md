@@ -8,7 +8,7 @@ AI 辅助数学研究与可复现计算实验。欢迎独立核查、纠错及�
 
 | Topic | Candidate result | Materials |
 | --- | --- | --- |
-| **Mathematical statistics** | Increasing independent e-mergers outside generalized martingale domination (candidate answer to Q3) | [Candidate proof and partial Lean verification](independent-e-mergers/) |
+| **Mathematical statistics** | Increasing independent e-mergers outside generalized martingale domination (candidate answer to Q3) | [Candidate all-K proof and complete two-input Lean counterexample](independent-e-mergers/) |
 | **Mathematical information / idealized attention** | Noisy two-head response probing: matching static three/four and adaptive three query orders | [H2 candidate proof and partial Lean verification](two-head-noisy-probes/) |
 | **Probability theory** | Sharp weak-law threshold for increasing subsequences of random permutations; complete supercritical separation | [R73 theorem and proof](increasing-subsequence-threshold/) |
 | **Matrix theory** | A real doubly stochastic spectrum of order six with no symmetric nonnegative realization | [Project and proof](doubly-stochastic-spectrum-6/) · [Check](doubly-stochastic-spectrum-6/check_six.py) |

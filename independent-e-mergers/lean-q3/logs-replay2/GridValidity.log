@@ -1,0 +1,6 @@
+'GridValidity.two_grid_payoff_submean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridValidity.linear_submean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridValidity.convex_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridValidity.positive_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridValidity.linear_validity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridValidity.two_grid_bonus_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,17 @@
+ProbabilityGrid.lean:68:0: warning: automatically included section variable(s) unused in theorem 'P6ProbabilityGrid.marginal_nonneg':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'P6ProbabilityGrid.measurable_hat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6ProbabilityGrid.hat_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6ProbabilityGrid.hat_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6ProbabilityGrid.marginal_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6ProbabilityGrid.marginal_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6ProbabilityGrid.marginal_submean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6ProbabilityGrid.hat_product_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6ProbabilityGrid.integral_hat_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6ProbabilityGrid.payoff_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6ProbabilityGrid.payoff_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6ProbabilityGrid.integral_payoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P6ProbabilityGrid.F0_valid' depends on axioms: [propext, Classical.choice, Quot.sound]

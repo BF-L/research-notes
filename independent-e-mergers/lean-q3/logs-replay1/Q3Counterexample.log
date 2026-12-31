@@ -1,0 +1,21 @@
+Q3Counterexample.lean:57:0: warning: automatically included section variable(s) unused in theorem 'Q3Counterexample.choice_bound':
+  [MeasurableSpace Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Ω] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Q3Counterexample.F0_evariable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.F0_valid_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.Q3_negative_K2_universal_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.merger22_fair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.F0_not_dominated_by_merger22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.F0_borel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.F0_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.F0_increasing_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.F0_increasing_y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.Q3_negative_K2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.qexpect_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.terminal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.choice_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.pts_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.mixture_fair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q3Counterexample.F0_not_dominated_by_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
