@@ -1,0 +1,9 @@
+Mathlib/Analysis/Normed/Algebra/Spectrum.olean
+Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.olean
+Mathlib/Analysis/Real/Spectrum.olean
+Mathlib/Analysis/Normed/Algebra/Exponential.olean
+Mathlib/Analysis/Normed/Algebra/UnitizationL1.olean
+Mathlib/Analysis/Normed/Ring/Units.olean
+Mathlib/Analysis/SpecialFunctions/Pow/Continuity.olean
+Mathlib/FieldTheory/IsAlgClosed/Spectrum.olean
+Mathlib/Topology/Algebra/Module/CharacterSpace.olean

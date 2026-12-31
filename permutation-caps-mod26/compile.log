@@ -1,0 +1,94 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+<stdin>:92:77: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<stdin>:103:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Mod26Frame.coords_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod26Frame.frame_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod26Frame.frameMap_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod26Frame.frameMap_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod26Frame.chart_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod26Frame.conic_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod26Frame.conic_nondeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod26Frame.conic_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:216:6: warning: Try `simp at h'` instead of `simpa using h'`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+<stdin>:221:6: warning: Try `simp at h'` instead of `simpa using h'`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Mod26Bridge.coordinate_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod26Bridge.axis_x_separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod26Bridge.axis_y_separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod26Bridge.lift_primitive_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod26Bridge.primitive_iff_bezout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod26Bridge.determinant_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod26Bridge.add_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod26Bridge.add_horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod26Bridge.normalized_same_conic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod26Bridge.uniform_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cap26.imageArc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cap26.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cap26.pair14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cap26.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arc13.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Arc13.frame13' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Arc13.unordered' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Arc13.noJoint' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+Cap26.raw [DecidableEq P] {l : List Pt} (h : Cap l) (n : 23 ≤ l.length) : Double
+'Cap26.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cap26.terminal [DecidableEq P] (transport : Double → Arc13.Joint) {l : List Pt} (h : Cap l) : l.length ≤ 22
+'Cap26.terminal' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+<stdin>:1065:8: warning: This simp argument is unused:
+  mul_ne_zero_iff
+
+Hint: Omit it from the simp argument list.
+  simp [̵m̵u̵l̵_̵n̵e̵_̵z̵e̵r̵o̵_̵i̵f̵f̵,̵h̵₀̵,̵h̵₁̵,̵h̵₂̵,̵h̵₃̵,̵p̵o̵w̵_̵n̵e̵_̵z̵e̵r̵o̵]̵[̲h̲₀̲,̲ ̲h̲₁̲,̲ ̲h̲₂̲,̲ ̲h̲₃̲,̲ ̲p̲o̲w̲_̲n̲e̲_̲z̲e̲r̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<stdin>:1065:36: warning: This simp argument is unused:
+  pow_ne_zero
+
+Hint: Omit it from the simp argument list.
+  simp [̵m̵u̵l̵_̵n̵e̵_̵z̵e̵r̵o̵_̵i̵f̵f̵,̵h̵₀̵,̵h̵₁̵,̵h̵₂̵,̵h̵₃̵,̵p̵o̵w̵_̵n̵e̵_̵z̵e̵r̵o̵]̵[̲m̲u̲l̲_̲n̲e̲_̲z̲e̲r̲o̲_̲i̲f̲f̲,̲ ̲h̲₀̲,̲ ̲h̲₁̲,̲ ̲h̲₂̲,̲ ̲h̲₃̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<stdin>:1131:8: warning: This simp argument is unused:
+  mul_ne_zero_iff
+
+Hint: Omit it from the simp argument list.
+  simp [m̵u̵l̵_̵n̵e̵_̵z̵e̵r̵o̵_̵if̵f̵,̵i̵nv_ne_zero, ̲pivot_ne (nn p hp), ̲pivot_ne (nn q hq), ̲pivot_ne (nn r hr),
+      map_det_ne h₀ h₁ h₂ h₃]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<stdin>:1131:24: warning: This simp argument is unused:
+  inv_ne_zero
+
+Hint: Omit it from the simp argument list.
+  simp [mul_ne_zero_iff,i̵n̵v̵_̵n̵e̵_̵z̵e̵r̵o̵,̵ ̲pivot_ne (nn p hp), ̲pivot_ne (nn q hq), ̲pivot_ne (nn r hr),
+      map_det_ne h₀ h₁ h₂ h₃]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Mod26Joint.frame_images' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod26Joint.det_tr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod26Joint.tr_injOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod26Joint.joint_of_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod26Joint.joint_of_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod26Joint.exclude' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+def Cap26.Cap : List Pt → Prop :=
+fun l =>
+  l.Nodup ∧
+    (∀ p ∈ l, ∀ q ∈ l, p ≠ q → p.1 ≠ q.1 ∧ p.2 ≠ q.2) ∧
+      ∀ p ∈ l, ∀ q ∈ l, ∀ r ∈ l, p ≠ q → p ≠ r → q ≠ r → ¬aligned p q r
+@[reducible] def Cap26.Pt : Type :=
+Fin 26 × Fin 26
+Cap26.permutation_cap_le22 {l : List Pt} (h : Cap l) : l.length ≤ 22
+'Cap26.transport22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cap26.permutation_cap_le22' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+exit_code=0

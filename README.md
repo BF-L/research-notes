@@ -29,12 +29,14 @@ AI 辅助数学研究与可复现计算实验。欢迎独立核查、纠错及�
 | **Discrete geometry** | Sorted projections of four and five points: candidate exact generic direction bounds | [Project](sorted-projections-45/) · [PDF](sorted-projections-45/proof.pdf) · [Check](sorted-projections-45/check.cpp) |
 | **Graph theory** | Triangle-free rectangle intersection graph requiring six colors, using 3,598 rectangles | [Project](rectangle-coloring/) · [Note](rectangle-coloring/NOTE.md) · [Check](rectangle-coloring/check.py) |
 | **Combinatorial optimization / submodularity** | Exact pairwise-independent gap 288/209 for a specified 12-item coverage instance | [G10 proof, Lean source and checks](pairwise-independent-coverage-gap/) |
+| **Finite geometry / combinatorics** | Upper bound 22 for the maximum permutation cap size modulo 26 (earlier bounds 18–24) | [G14 proof and full Lean certificate](permutation-caps-mod26/) |
 | **Extremal combinatorics / Ulam metric** | Explicit quartic sufficient threshold for the diametric theorem and its equality families | [G13 theorem and full Lean proof](ulam-diameter/) |
 
 ### Linear algebra & matrix theory · 线性代数与矩阵论
 
 | Topic | Candidate result | Materials |
 | --- | --- | --- |
+| **Weighted spectral graph theory** | Variational formula and all minimizers of spectral radius for symmetric nonnegative matrices with prescribed row sums | [G15 proof and full Lean certificate](minimum-spectral-radius-row-sums/) |
 | **Matrix theory** | A real doubly stochastic spectrum of order six with no symmetric nonnegative realization | [Project and proof](doubly-stochastic-spectrum-6/) · [Check](doubly-stochastic-spectrum-6/check_six.py) |
 
 ### AI & mathematical information · AI 与数学信息
