@@ -1,0 +1,73 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+=== R082.lean ===
+R082.lean:24:30: warning: unused variable `hr`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+R082.lean:38:5: warning: unused variable `ha`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+=== Model.lean ===
+Try this:
+  ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Model.lean:116:17: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵ ̵add_smul, smul_add, smul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Model.lean:133:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Model.lean:134:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+=== Witness.lean ===
+=== Upper.lean ===
+Upper.lean:26:64: warning: This simp argument is unused:
+  real_inner_comm g0 g2
+
+Hint: Omit it from the simp argument list.
+  simp only [← real_inner_self_eq_norm_sq, ̲inner_sub_left, ̲inner_sub_right, ̲inner_add_right,
+      inner_neg_right, ̲real_inner_smul_right, ̲real_inner_comm g0 g1, ̲real_inner_comm g0 g2̵3̲,
+      real_inner_comm g0̵ ̵g̵3̵,̵r̵e̵a̵l̵_̵i̵n̵n̵e̵r̵_̵c̵o̵m̵m̵ ̵g̵1 g2, ̲real_inner_comm g1 g3, ̲real_inner_comm g2 g3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Upper.lean:27:4: warning: This simp argument is unused:
+  real_inner_comm g0 g3
+
+Hint: Omit it from the simp argument list.
+  simp only [← real_inner_self_eq_norm_sq, ̲inner_sub_left, ̲inner_sub_right, ̲inner_add_right,
+      inner_neg_right, ̲real_inner_smul_right, ̲real_inner_comm g0 g1, ̲real_inner_comm g0 g2,
+      real_inner_comm g0̵ ̵g̵3̵,̵r̵e̵a̵l̵_̵i̵n̵n̵e̵r̵_̵c̵o̵m̵m̵ ̵g̵1 g2, ̲real_inner_comm g1 g3, ̲real_inner_comm g2 g3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Upper.lean:81:53: warning: unused variable `hr`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Upper.lean:90:16: warning: This simp argument is unused:
+  axis_inner he
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵ ̵[̵l̵i̵f̵t̵F̵,̵a̵x̵i̵s̵_̵i̵n̵n̵e̵r̵ ̵h̵e̵,̵q̵F̵,̵r̵e̵a̵l̵_̵i̵n̵n̵e̵r̵_̵s̵e̵l̵f̵_̵e̵q̵_̵n̵o̵r̵m̵_̵s̵q̵,̵h̵e̵]̵s̲i̲m̲p̲ ̲[̲l̲i̲f̲t̲F̲,̲ ̲q̲F̲,̲ ̲r̲e̲a̲l̲_̲i̲n̲n̲e̲r̲_̲s̲e̲l̲f̲_̲e̲q̲_̲n̲o̲r̲m̲_̲s̲q̲,̲ ̲h̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'R082.candidate_isGreatest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R082.other_steps_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R082.witness_forces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R082.model_iff_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R082.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R082.candidate_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R082.exact_sqrt2' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ALL REQUESTED MODULES
+EXIT=0
