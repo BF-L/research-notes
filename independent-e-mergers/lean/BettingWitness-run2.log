@@ -1,0 +1,4 @@
+'BettingWitness.fair_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BettingWitness.fair_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BettingWitness.fair_strategy' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

@@ -1,0 +1,146 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,xcolor,fancyhdr}
+\definecolor{ink}{HTML}{125965}
+\usepackage[colorlinks,urlcolor=ink,linkcolor=ink]{hyperref}
+\hypersetup{pdftitle={Increasing mergers of independent e-values}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}MATHEMATICAL STATISTICS}
+\fancyhead[R]{\small\sffamily Independent e-values}
+\fancyfoot[L]{\small\sffamily AI-assisted candidate note \quad / \quad Not peer reviewed}\fancyfoot[R]{\small\thepage\ / 5}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\newcommand{\hd}[1]{\par\medskip{\large\bfseries\color{ink}#1}\par}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\G}{\{0,\tfrac12,\tfrac32,2\}}
+\newcommand{\ind}{\mathbf 1}
+\begin{document}
+{\Large\bfseries Increasing mergers of independent e-values\\[4pt] beyond generalized martingale mergers\par}
+\medskip
+An adaptive betting strategy can choose which e-value to read next, but it must place its bet before seeing that value. We construct a dependent law under which every such bet is fair, yet a valid increasing merger of independent inputs pays more than one on average. A four-point grid in each coordinate suffices.
+
+\hd{1. Question and result}
+An e-variable is a nonnegative random variable of mean at most one. Call a Borel function $F:[0,\infty)^K\to[0,\infty)$ an independent e-merging function (ie-merger) if
+\[
+ \E F(X_1,\ldots,X_K)\le 1
+\]
+for every collection of independent e-variables. Domination means $M(x)\ge F(x)$ at every input. Vovk and Wang [1, Section 7, Question 3, p.~1203] ask whether every increasing ie-merger admits such a dominator among generalized martingale mergers. Their Example 4, credited to Zhenyuan Zhang, gives a counterexample without monotonicity.
+
+\textbf{Candidate theorem.} For every integer $K\ge2$, there is a symmetric ie-merger $F$ that is strictly increasing in each coordinate and is the restriction of an entire function of $K$ complex variables. For $G=\G$ it satisfies
+\[
+ 0\le F(x)\le\frac{6K+1}{3K+8/9}<2\qquad(x\in[0,\infty)^K)
+\]
+and every generalized martingale merger $M$ of [1, (18)--(19)] satisfies
+\[
+ \boxed{\displaystyle\max_{z\in G^K}\bigl(F(z)-M(z)\bigr)
+              \ \ge\ \frac1{54K+16}.}
+\]
+Thus the answer to Question 3 is negative even with strict monotonicity and real analyticity. The displayed gap is a guarantee, with no claim of optimality.
+
+\textbf{Scope.} The bound below two has a practical consequence. An e-test rejecting when $F\ge1/\alpha$ never rejects for $0<\alpha\le1/2$. The result concerns pointwise domination and gives no power comparison or practical solution to Questions 1 and 2. Precision, meaning expectation one for every independent mean-one input, is a separate condition in Question 4. Section 5 explains why our separating law cannot witness such a counterexample.
+\newpage
+\hd{2. A linear test for adaptive mixtures}
+In [1, Section 6], a deterministic strategy starts at $C_0\in[0,1]$. At each of $K$ steps, from the revealed history it chooses an unread index $I_j$ and a fraction $s_j\in[0,1]$, both measurably, before reading $X_{I_j}$. Its capital becomes
+\[
+ C_j=C_{j-1}\bigl(1+s_j(X_{I_j}-1)\bigr).
+\]
+A generalized martingale merger is a probability mixture of the resulting terminal functions. The reading and betting rules may be jointly randomized. Conditioning on the strategy fixes both rules.
+
+Take any finitely supported law $Q$ on the input space such that
+\[
+ \E_Q[X_i\mid X_{-i}]=1\quad(1\le i\le K). \tag{1}
+\]
+Here $X_{-i}$ lists the other coordinates. Then $\E_Q M\le1$ for every such mixture. Indeed, for a fixed strategy,
+\[
+ C_j-C_{j-1}=\sum_i A_{ji}(X_{-i})(X_i-1),
+ \qquad A_{ji}=\ind_{\{I_j=i\}}C_{j-1}s_j.
+\]
+To evaluate $A_{ji}$ without $X_i$, simulate up to the first request for $i$ or the choice at step $j$, whichever comes first. If $i$ was requested earlier it cannot be selected again, so the coefficient is zero. Otherwise the decision at step $j$ and current stake use only other coordinates. Each summand has mean zero by (1). All capitals are bounded on the finite support uniformly over strategies, so summation and averaging prove the claim.
+
+\textbf{A symmetric law.} Each $z\in G$ is determined by its two bits
+\[
+ s(z)=\ind_{\{z>1\}},\qquad a(z)=\ind_{\{|z-1|=1/2\}}.
+\]
+Write $s_i=s(z_i)$ and $a_i=a(z_i)$. On $G^K$ define
+\[
+ W(z)=\ind\left\{\sum_i a_i\equiv\sum_{i<j}s_i s_j\pmod 2\right\},
+ \qquad Q(z)=\frac1Z W(z)\prod_i |z_i-1|^{-1}, \tag{2}
+\]
+where $Z$ normalizes the weights. Fix all coordinates except $i$. For each sign $s_i$ exactly one amplitude bit $a_i$ satisfies the parity equation. There are therefore two positive weights in each fiber, one below and one above one. Multiplying by $z_i-1$ makes them equal in magnitude and opposite in sign. This proves $Z>0$, (1), and $\E_Q W=1$. This law will test domination only. Validity of the merger is required under independent inputs.
+\newpage
+\hd{3. A product bound and an exact certificate}
+For independent $G$-valued inputs of mean exactly one,
+\[
+ \E W\le8/9. \tag{3}
+\]
+The maximum is attained on a product of extreme marginals. Indeed the feasible marginal polytope is compact, and holding the others fixed leaves a linear objective, so one can replace each marginal at a maximum by an extreme maximizer. Three or more positive masses admit a nonzero perturbation preserving mass and mean in both directions. Since $1\notin G$, each extreme law therefore has one low and one high atom. Their distances from one are in $\{1/2,1\}$, so each probability is at least $1/3$.
+
+For each coordinate the amplitude is now a deterministic function of its own sign. Freeze coordinates $3,\ldots,K$. On the four possible sign pairs $(s_1,s_2)$, sum the four parity equations modulo two. On the left each one-variable contribution occurs twice and the constant occurs four times. On the right the constant and linear terms cancel, while $s_1s_2$ contributes one. Thus at least one equation fails, the usual CHSH four-cell contradiction [2]. Its conditional probability is at least $1/9$ by independence. Averaging proves (3).
+
+\textbf{Adding a linear term.} With $D=3K+8/9$ define the grid payoff
+\[
+ F_0(z)=\frac{3\sum_i z_i+W(z)}{D}.
+\]
+Under independent mean-one grid inputs its expectation is at most one. Under (2) it is $(3K+1)/D=1+1/(9D)$. The linear term also makes each adjacent coordinate slope lie in $[1/D,5/D]$, since a bonus change has magnitude at most one and each grid spacing is at least $1/2$.
+
+\textbf{Two inputs.} In increasing grid order for both axes, the exact tables before smoothing are
+\[
+ 19Q=\begin{pmatrix}1&0&0&1\\0&4&4&0\\0&4&0&2\\1&0&2&0\end{pmatrix},
+ \qquad
+ 124F_0=\begin{pmatrix}
+ 18&27&81&126\\27&72&126&135\\81&126&162&207\\126&135&207&216
+ \end{pmatrix}.
+\]
+Each row and column of the first matrix annihilates $(-2,-1,1,2)$ by dot product. Its entries sum to 19. The second matrix has entries $54(z_i+z_j)+18\ind_{\{Q_{ij}>0\}}$ with $z_i,z_j$ denoting grid levels. The entrywise product of the displayed matrices sums to $2394$, giving $\E_Q F_0=63/62$. The upper bound (3) need not be sharp. The four extreme mean-one laws per side give maximum bonus expectation $5/6$ here.
+\newpage
+\hd{4. Extending and smoothing the payoff}
+Extend $F_0$ on each grid box by interpolation affine in each coordinate separately. Outside $[0,2]^K$ first cap each input at two. The formulas agree on common faces. Every coordinate slope inside the cube is a convex combination of parallel edge slopes, so the extension is increasing there, nondecreasing globally and $5/D$-Lipschitz for the $\ell^1$ norm. It is symmetric and takes values in $[0,(6K+1)/D]$.
+
+\textbf{Validity for general inputs.} Cap independent e-variables at two. Independently round each capped value $x$ to its adjacent grid levels $l<u$, choosing $u$ with probability $(x-l)/(u-l)$, keeping grid points fixed. The rounded coordinates are independent with means at most one. Conditional expectation of the grid payoff equals the interpolant by separate affinity.
+
+For a rounded coordinate of mean $m<1$, independently replace it by two with probability $(1-m)/(2-m)$. This raises its mean to one and can only increase the payoff. Use independent replacements in all coordinates. The product bound (3) applies now and proves $\E F_0\le1$ for the original inputs. Raising means is essential to this argument since $W(0,\ldots,0)=1$.
+
+\textbf{Strict increase and analyticity.} Use the classical Poisson approximation operator [3] independently in each coordinate. Set $n=2(90K)^2$. At $x$ let $N_i$ be independent Poisson counts with means $nx_i$ and define a deterministic function
+\[
+ F(x)=\E F_0(N/n)
+ =e^{-n\sum_i x_i}\sum_{j\in\mathbb N_0^K}
+ F_0(j/n)\prod_{i=1}^K\frac{(nx_i)^{j_i}}{j_i!}.
+\]
+For complex $x$ the series is absolutely majorized by $((6K+1)/D)\exp(n\sum_i|x_i|)$, giving normal convergence on compact sets. Thus $F$ extends to an entire function. On the nonnegative orthant it retains symmetry and the same bounds. Given independent random inputs, independent conditional Poisson sampling preserves independence and each mean after division by $n$. Applying validity of $F_0$ to these outputs proves validity of $F$.
+
+To increase one input, add an independent Poisson increment of positive mean to that count. The payoff never decreases. With positive probability the old count is zero and the increment is one, giving a strict increase even if other coordinates are capped. Finally, by the variance of a Poisson count, at each $z\in G^K$
+\[
+ |F(z)-F_0(z)|\le\frac5D\sum_i\sqrt{z_i/n}
+ \le\frac{5K}{D}\sqrt{2/n}=\frac1{18D}.
+\]
+Hence $\E_Q(F-M)\ge1/(18D)=1/(54K+16)$. Some support point attains at least this difference, proving the theorem.
+\newpage
+\hd{5. Why this test cannot detect a precise merger}
+Call a function $B$ precise if its expectation is one on every product of mean-one input laws. For any finitely supported $Q$ satisfying (1), such a function satisfies
+\[
+ \E_Q B=1. \tag{4}
+\]
+This elementary observation distinguishes the separating functional above from a test for precision.
+
+\textbf{Proof.} Let $G_i$ be the actual marginal support of $Q$ in coordinate $i$, and put
+\[
+ H_i=\left\{v\in\R^{G_i}:\ \sum_{z\in G_i}(z-1)v_z=0\right\}.
+\]
+The mean-one probability vectors on $G_i$ span $H_i$. Indeed the marginal $p_i$ of $Q$ is strictly positive there and has mean one. For any $v\in H_i$ subtract $(\sum_z v_z)p_i$ to obtain a vector $w$ of total mass zero in $H_i$. Then $p_i+\lambda w$ is a mean-one probability for sufficiently small positive $\lambda$, proving the span assertion. This includes the singleton support $\{1\}$.
+
+Regard the mass array of $Q$ as a tensor in $\bigotimes_i\R^{G_i}$. Condition (1) places every fiber in direction $i$ in $H_i$, including zero fibers. Applying the orthogonal projection onto $H_i$ in that coordinate therefore leaves the array unchanged. The projections in distinct coordinates commute and their product projects onto $\bigotimes_i H_i$. Hence $Q$ belongs to that tensor product. By precision the array $B-1$ is orthogonal to every product of mean-one probability vectors, so by the span assertion it is orthogonal to $Q$. This proves (4).
+
+In particular our $F$ cannot be precise. Equation (4) concerns only the finite-support conditional-mean test. It gives no martingale representation theorem. A public construction by DannyExperiments [4] addresses Question 4 with a nonmonotone precise example. Its stated scope differs from the increasing requirement here.
+
+\hd{References and verification}
+{\small
+[1] V. Vovk and R. Wang, \href{https://doi.org/10.1214/24-EJS2228}{Merging sequential e-values via martingales}, Electronic Journal of Statistics 18 (2024), 1185--1205. See \href{https://pure.royalholloway.ac.uk/ws/portalfiles/portal/61949496/24-EJS2228.pdf}{Section 6, (18)--(19), Example 4 and Section 7, p.~1203}.
+
+[2] IBM Quantum Learning, \href{https://quantum.cloud.ibm.com/learning/courses/basics-of-quantum-information/entanglement-in-action/chsh-game}{CHSH game}, classical strategy argument.
+
+[3] O. Sz\'asz, \href{https://nvlpubs.nist.gov/nistpubs/jres/045/jresv45n3p239_A1b.pdf}{Generalization of S. Bernstein's polynomials to the infinite interval}, Journal of Research of the National Bureau of Standards 45 (1950), Research Paper 2131.
+
+[4] DannyExperiments, \href{https://github.com/DannyExperiments/precise-independent-e-merger-counterexample}{A precise independent e-merger outside martingale mixtures}, public repository README, cited for scope only.
+
+AI-assisted candidate note, 31 December 2026. Internal mathematical reviews and a limited literature search do not establish global priority. The accompanying Lean files verify finite identities, the two-input real-marginal bound and adaptive betting witness; the full theorem is not machine-verified. No external peer review. LBF is the repository maintainer.}
+\end{document}

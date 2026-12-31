@@ -1,0 +1,9 @@
+'IncreasingMergers.nonnegativeGridMass' does not depend on any axioms
+'IncreasingMergers.gridMass' depends on axioms: [propext]
+'IncreasingMergers.conditionalMeanRows' depends on axioms: [propext]
+'IncreasingMergers.conditionalMeanCols' depends on axioms: [propext]
+'IncreasingMergers.gridPayoff' depends on axioms: [propext]
+'IncreasingMergers.positivePayoffGap' does not depend on any axioms
+'IncreasingMergers.noFourParityEquations' does not depend on any axioms
+'IncreasingMergers.productBoundFromFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
