@@ -12,6 +12,7 @@ AI 辅助数学研究与可复现计算实验。欢迎独立核查、纠错及�
 | --- | --- | --- |
 | **Probability theory** | Sharp weak-law threshold for increasing subsequences of random permutations; complete supercritical separation | [R73 theorem and proof](increasing-subsequence-threshold/) |
 | **Mathematical statistics** | Increasing independent e-mergers outside generalized martingale domination (candidate answer to Q3) | [All-K strong theorem and full Lean verification](independent-e-mergers/) |
+| **Probability / percolation** | Strict lower bound on one-independent six-cycle connectivity; for p=3/4, >0.3455 | [G11 theorem and full Lean proof](one-independent-six-cycle/) |
 
 ### Quantum information & spectral graph theory · 量子信息与谱图论
 
@@ -40,6 +41,7 @@ AI 辅助数学研究与可复现计算实验。欢迎独立核查、纠错及�
 | Topic | Candidate result | Materials |
 | --- | --- | --- |
 | **Mathematical information / idealized attention** | Noisy two-head response probing: matching static three/four and adaptive three query orders | [H2 candidate proof and partial Lean verification](two-head-noisy-probes/) |
+| **Optimization / gradient descent** | Unique minimax sequence for a specified restricted three-step domain, attained worst-case score | [G12 theorem and full Lean proof](three-step-gradient-minimax/) |
 
 Each project has its own README, supporting material, reproducibility instructions and license. The original rectangle project has moved into [rectangle-coloring](rectangle-coloring/); its [previous version](https://github.com/BF-L/research-notes/tree/f53e874e10dcf309a876cfa0ec09af0407e71e0f) remains available in the commit history.
 
