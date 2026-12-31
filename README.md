@@ -8,6 +8,7 @@ AI 辅助数学研究与可复现计算实验。欢迎独立核查、纠错及�
 
 | Topic | Candidate result | Materials |
 | --- | --- | --- |
+| **Quantum walks / spectral graph theory** | Candidate unicyclic PST inverse constructions for all four- and five-frequency layers and two specified six-frequency families | [Proof notes and regression checks](unicyclic-perfect-state-transfer/) |
 | **Quantum graph theory** | Candidate exact quantum chromatic number of ternary Hamming graphs at the critical distance (all admissible lengths) | [Proof and regression check](ternary-hamming-quantum-coloring/) |
 | **Mathematical statistics** | Increasing independent e-mergers outside generalized martingale domination (candidate answer to Q3) | [All-K strong theorem and full Lean verification](independent-e-mergers/) |
 | **Mathematical information / idealized attention** | Noisy two-head response probing: matching static three/four and adaptive three query orders | [H2 candidate proof and partial Lean verification](two-head-noisy-probes/) |
