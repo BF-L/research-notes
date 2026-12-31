@@ -1,0 +1,308 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Audit325.lean: OK
+Base325.lean: OK
+Check326.lean: OK
+ChildrenAB.lean: OK
+Count325.lean: OK
+Final.lean: OK
+Fits.lean: OK
+Force325.lean: OK
+Input.lean: OK
+Join325.lean: OK
+ResidualCover.lean: OK
+Step325.lean: OK
+lean-toolchain: OK
+lake-manifest.json: OK
+compiling Input
+'P007.existsRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.residualOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.stepInv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.actualDiameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiling Base325
+'R059.cover_mass' depends on axioms: [propext]
+'R059.a_covers' depends on axioms: [propext, Quot.sound]
+'R059.a_budget' depends on axioms: [propext]
+'R059.retained_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R059.retained_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R059.b_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R059.b_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R059.b_budget' depends on axioms: [propext]
+compiling Fits
+'P007.fits_iff_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.rootFits' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiling ChildrenAB
+'P007.coverA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.coverB' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiling Count325
+'Leaf59.leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leaf59.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leaf59.concreteLeaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leaf59.stateLeaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leaf59.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.memberLeaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.conditionalCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiling Force325
+Force325.lean:38:24: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵l̵e̵v̵e̵l̵s̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵i̵f̵_̵n̵e̵g̵[̲l̲e̲v̲e̲l̲s̲,̲ ̲i̲f̲_̲n̲e̲g̲ (ne y hy)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'R059.memK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R059.chooseW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R059.boundK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R059.actualB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R059.repeatOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R059.keptLevels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R059.offK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R059.isolated' depends on axioms: [propext]
+'R059.liftOff' depends on axioms: [propext, Quot.sound]
+'R059.distanceOff' depends on axioms: [propext, Quot.sound]
+Force325.lean:427:21: warning: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  simp [̵e̵r̵a̵s̵e̵S̵e̵t̵,̵L̵i̵s̵t̵.̵f̵i̵l̵t̵e̵r̵_̵c̵o̵n̵s̵,̵e̵,̵L̵i̵s̵t̵.̵i̵d̵x̵O̵f̵_̵c̵o̵n̵s̵,̵b̵e̵q̵_̵e̵q̵_̵f̵a̵l̵s̵e̵_̵i̵f̵f̵_̵n̵e̵.̵m̵p̵r̵[̲e̲r̲a̲s̲e̲S̲e̲t̲,̲ ̲e̲,̲ ̲L̲i̲s̲t̲.̲i̲d̲x̲O̲f̲_̲c̲o̲n̲s̲,̲ ̲b̲e̲q̲_̲e̲q̲_̲f̲a̲l̲s̲e̲_̲i̲f̲f̲_̲n̲e̲.̲m̲p̲r̲ ne] at hh ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Force325.lean:430:34: warning: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  simp [̵e̵r̵a̵s̵e̵S̵e̵t̵,̵e̵,̵L̵i̵s̵t̵.̵f̵i̵l̵t̵e̵r̵_̵c̵o̵n̵s̵]̵[̲e̲r̲a̲s̲e̲S̲e̲t̲,̲ ̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Force325.lean:432:21: warning: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  simp [̵e̵r̵a̵s̵e̵S̵e̵t̵,̵L̵i̵s̵t̵.̵f̵i̵l̵t̵e̵r̵_̵c̵o̵n̵s̵,̵e̵,̵L̵i̵s̵t̵.̵i̵d̵x̵O̵f̵_̵c̵o̵n̵s̵,̵b̵e̵q̵_̵e̵q̵_̵f̵a̵l̵s̵e̵_̵i̵f̵f̵_̵n̵e̵.̵m̵p̵r̵[̲e̲r̲a̲s̲e̲S̲e̲t̲,̲ ̲e̲,̲ ̲L̲i̲s̲t̲.̲i̲d̲x̲O̲f̲_̲c̲o̲n̲s̲,̲ ̲b̲e̲q̲_̲e̲q̲_̲f̲a̲l̲s̲e̲_̲i̲f̲f̲_̲n̲e̲.̲m̲p̲r̲ ne] at hh ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Force325.lean:517:28: warning: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵ ̵[̵L̵i̵s̵t̵.̵f̵i̵l̵t̵e̵r̵_̵c̵o̵n̵s̵,̵e̵]̵s̲i̲m̲p̲ ̲[̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Force325.lean:532:21: warning: This simp argument is unused:
+  eraseSet
+
+Hint: Omit it from the simp argument list.
+  simp [̵e̵r̵a̵s̵e̵S̵e̵t̵,̵s̵a̵m̵e̵[̲s̲a̲m̲e̲ b]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'R059.fourthIsolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R059.chainAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R059.levelCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R059.forcedT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.nodeInside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.fixedInside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.forcedLabels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.outsideCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.forcedNode' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiling ResidualCover
+'P007.cut_eq_iff_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.minInvCover_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.witness_iff_minCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.parentResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.dist_cut_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiling Step325
+'Ulam59.D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ulam59.E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R059.d_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R059.d_budget' depends on axioms: [propext]
+'R059.e_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R059.e_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R059.e_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R059.gap' depends on axioms: [propext, Quot.sound]
+'R059.c_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R059.c_budget' depends on axioms: [propext, Quot.sound]
+'R059.raw_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R059.raw_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R059.children_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R059.choose_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R059.from_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.Bridge.memberFits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.Bridge.toMember' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.Bridge.rawLegal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.Bridge.kids_param' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.Bridge.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.Bridge.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.Bridge.common_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R059.path_and_mass' depends on axioms: [propext, Quot.sound]
+'P007.Bridge.plan_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.Bridge.branch_param' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.Bridge.branch_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.Bridge.branch_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.Bridge.root_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.Bridge.actual_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiling Audit325
+P007.optimal {n : ℕ} (x y : Word n) : Align x y (dist x y)
+P007.activeWitness {n : ℕ} {C : Labels n} {x y : Word n} (hx : OrderOn C x) (hy : OrderOn C y) :
+  ∃ E ⊆ Finset.univ \ C, Finset.card E = dist x y ∧ cut E x = cut E y
+P007.parentResidual {n d : ℕ} {x : Word n} {u : Node n} (I : Input n d) (hx : x ∈ I.F) (hm : Member u d x) :
+  ∃ E H, Witness u d x E H ∧ MinInvCover (Finset.univ \ (u.C ∪ E)) H (leftWord u x E) (rightWord u E)
+P007.Bridge.memberFits {n d : ℕ} (I : Input n d) {u : Node n} {x : Word n} (hx : x ∈ I.F) (hm : Member u d x) :
+  ∃ E H,
+    R059.fits (Bridge.enc d u) x (Finset.toList E) (Finset.toList H) ∧
+      Finset.card H = dist (leftWord u x E) (rightWord u E)
+P007.Bridge.toMember {n d : ℕ} {u : Node n} {w : R059.ANode (Fin n)} (ok : Bridge.Legal w) {x E H : Word n}
+  (f : R059.fits w x E H) (hl : w.allowance = u.L d + 1) : Member (Bridge.pack u w ok) d x
+P007.forcedNode {n d : ℕ} (I : Input n d) (u : Node n) (hu : u.inv I) (s : ℕ) (hs : M I = d + s) (hl : u.depth < 2 * s)
+  {x : Word n} (hx : x ∈ I.F) (hm : Member u d x) :
+  ∃ ρ ∈ I.F,
+    ∃ W,
+      (∀ y ∈ I.F, value u.toCenter y ≤ value u.toCenter ρ) ∧
+        Finset.card W = value u.toCenter ρ ∧
+          cut W (cut u.C ρ) = cut W u.pi ∧
+            have K := coreK u ρ W;
+            Finset.card K ≤ 6 * d ∧
+              ∀ γ ∈ I.F,
+                Member u d γ →
+                  ∃ E H,
+                    E ⊆ Finset.univ \ u.C ∧
+                      Finset.card E = u.e ∧
+                        Finset.card H = dist (leftWord u γ E) (rightWord u E) ∧
+                          Finset.card H ≤ u.h ∧
+                            cut H (leftWord u γ E) = cut H (rightWord u E) ∧
+                              (∀ a ∈ rightWord u E, absGap (pos a (leftWord u γ E)) (pos a (rightWord u E)) ≤ u.L d) ∧
+                                (Finset.card H < u.h ∨
+                                  (∃ a ∈ E, a ∈ K) ∨
+                                    (∃ a ∈ u.C ∪ E, absGap (pos a γ) (pos a ρ) ≤ d) ∨
+                                      ∃ a ∈ H, ∃ b ∈ K, absGap (pos a u.pi) (pos b u.pi) ≤ 17 * d)
+def P007.Bridge.Force : {n d : ℕ} → Input n d → ℕ → Prop :=
+fun {n d} I s =>
+  ∀ (u : Node n),
+    Bridge.Live I s u →
+      ∀ ρ ∈ I.F,
+        ∀ W ⊆ Finset.univ \ u.C,
+          Finset.card W = value u.toCenter ρ →
+            cut W (cut u.C ρ) = cut W u.pi →
+              (∀ y ∈ I.F, value u.toCenter y ≤ Finset.card W) →
+                d < Finset.card u.C + u.e + u.h + Finset.card W →
+                  ∃ K,
+                    W ⊆ K ∧
+                      Finset.card K ≤ 9 * d ∧
+                        K ⊆ Finset.univ \ u.C ∧
+                          ∀ x ∈ I.F,
+                            Member u d x →
+                              ∀ (E H : Labels n),
+                                R059.fits (Bridge.enc d u) x (Finset.toList E) (Finset.toList H) →
+                                  Finset.card H = dist (leftWord u x E) (rightWord u E) → Bridge.Four d u x ρ E H K
+P007.Bridge.common_step {n d : ℕ} (I : Input n d) {u : Node n} (inv : u.inv I) {s : ℕ} (hs : M I = d + s)
+  (hl : u.depth < 2 * s) {x₀ : Word n} (hx₀ : x₀ ∈ I.F) (hm₀ : Member u d x₀) :
+  ∃ ρ ∈ I.F,
+    ∃ W ⊆ Finset.univ \ u.C,
+      Finset.card W = value u.toCenter ρ ∧
+        cut W (cut u.C ρ) = cut W u.pi ∧
+          (∀ y ∈ I.F, value u.toCenter y ≤ Finset.card W) ∧
+            d < Finset.card u.C + u.e + u.h + Finset.card W ∧
+              ∀ (K : Labels n),
+                W ⊆ K →
+                  Finset.card K ≤ 9 * d →
+                    K ⊆ Finset.univ \ u.C →
+                      R059.total (Bridge.weight d) (Bridge.kids d u ρ K) ≤ 500 * d ^ 2 * Bridge.weight d u ∧
+                        (∀ v ∈ Bridge.kids d u ρ K, ParamStep u v ∧ v.inv I ∧ v.L d = u.L d + 1) ∧
+                          ∀ x ∈ I.F,
+                            Member u d x →
+                              (∀ (E H : Labels n),
+                                  R059.fits (Bridge.enc d u) x (Finset.toList E) (Finset.toList H) →
+                                    Finset.card H = dist (leftWord u x E) (rightWord u E) → Bridge.Four d u x ρ E H K) →
+                                ∃ v ∈ Bridge.kids d u ρ K, Member v d x
+P007.Bridge.actual_frontier {n d s : ℕ} (I : Input n d) (hs : M I = d + s) (force : Bridge.Force I s) :
+  ∃ r,
+    r.depth = 0 ∧
+      r.h = 0 ∧
+        r.inv I ∧
+          have vs := Bridge.leaves (Bridge.branch I hs force) (2 * s) r;
+          (∀ u ∈ vs, u.inv I ∧ u.depth = 2 * s ∧ u.m = d - s ∧ u.L d ≤ 8 * d) ∧
+            (∀ x ∈ I.F, ∃ u ∈ vs, Member u d x) ∧ R059.total (Bridge.weight d) vs ≤ (500 * d ^ 2) ^ (2 * s)
+def P007.Expand : {n d : ℕ} → Input n d → ℕ → Prop :=
+fun {n d} I s =>
+  ∀ (u : Node n),
+    u.inv I →
+      u.depth < 2 * s →
+        (∃ x ∈ I.F, fits u d x) →
+          ∃ vs,
+            (∀ v ∈ vs, ParamStep u v) ∧
+              (∀ x ∈ I.F, fits u d x → ∃ v ∈ vs, fits v d x) ∧ R059.total (mass d) vs ≤ 500 * d ^ 2 * mass d u
+P007.conditionalCount {n d : ℕ} (I : Input n d) (s : ℕ) (hs : M I = d + s) (ex : Expand I s) :
+  I.F.card ≤ (500 * d ^ 2) ^ (2 * s) * n ^ (d - s)
+'P007.witnessToList325' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.forcedNode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.Bridge.common_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.Bridge.actual_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.conditionalCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiling Join325
+'P007.forceToExpand325' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.fromForcedFields325' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiling Check326
+'P007.Bridge.force_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.Bridge.frontierClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.Bridge.branch_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.Bridge.force_to_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.Bridge.count_via_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.Bridge.count_via_actual_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+P007.forceCount {n d s : ℕ} (I : P007.Input n d) (hs : P007.M I = d + s) (force : P007.Bridge.Force I s) :
+  I.F.card ≤ (500 * d ^ 2) ^ (2 * s) * n ^ (d - s)
+P007.actualCount {n d s : ℕ} (I : P007.Input n d) (hs : P007.M I = d + s) (force : P007.Bridge.Force I s) :
+  I.F.card ≤ (500 * d ^ 2) ^ (2 * s) * n ^ (d - s)
+'P007.forceExpand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.forceCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.actualCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+P007.count326 {n d s : ℕ} (I : Input n d) (hs : M I = d + s) : I.F.card ≤ (500 * d ^ 2) ^ (2 * s) * n ^ (d - s)
+'P007.count326' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiling Final
+'P007.large_strict326' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.small_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.Cyl.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.cylinder_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.cylinder_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.cylinder_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.cylinder_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.small_class_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.radTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.smallReduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.threshold327' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.radOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem P007.threshold : ∀ {n d : ℕ} (F : Finset (Word n)),
+  1 ≤ d →
+    d < n →
+      500000 * d ^ 4 < n →
+        (∀ x ∈ F, OrderOn ∅ x) →
+          (∀ x ∈ F, ∀ y ∈ F, dist x y ≤ d) →
+            F.card ≤ n.descFactorial d ∧
+              (F.card = n.descFactorial d ↔
+                ∃ v, Finset.card v.C = d ∧ ∀ (x : Word n), x ∈ F ↔ OrderOn ∅ x ∧ cut v.C x = v.pi) :=
+fun {n d} F hd dn ht valid diam =>
+  if h : F.Nonempty then
+    let I := { F := F, ne := h, range := ⟨hd, dn⟩, perm := valid, diam := diam };
+    threshold327 I ht fun v hw x x => radOne I v hw cylinder_card
+  else
+    have empty := Finset.not_nonempty_iff_eq_empty.mp h;
+    have pos := Nat.descFactorial_pos.mpr (LT.lt.le dn);
+    ⟨of_eq_true (Eq.trans (congrArg (fun x => x.card ≤ n.descFactorial d) empty) (one_le._simp_4 (n.descFactorial d))),
+      {
+        mp := fun eq =>
+          Decidable.byContradiction fun a =>
+            threshold._proof_1_1 pos (Eq.mp (congrArg (fun x => x.card = n.descFactorial d) empty) eq),
+        mpr := fun a =>
+          Exists.casesOn a fun v h =>
+            And.casesOn h fun cd full =>
+              Exists.casesOn (cylinder_card v) fun S h =>
+                And.casesOn h fun mem sz =>
+                  have same := Finset.ext fun x => Iff.trans (full x) (Iff.symm (mem x));
+                  Eq.mpr (id (congrArg (fun _a => _a.card = n.descFactorial d) same))
+                    (Eq.mpr (id (congrArg (fun _a => _a = n.descFactorial d) sz))
+                      (Eq.mpr (id (congrArg (fun _a => n.descFactorial _a = n.descFactorial d) cd))
+                        (Eq.refl (n.descFactorial d)))) }⟩
+'P007.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P007.maximum_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+all 12 modules passed
