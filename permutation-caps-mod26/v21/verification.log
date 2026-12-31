@@ -1,0 +1,45 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Cap26.last21 (stop : FiniteStop) {l : List Pt} (h : Cap l) : l.length ≤ 21
+'Cap26.impossible7447' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Cap26.last21' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Cap26Finite22.reject_14_12_share7' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Cap26Finite22.share6_two' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+def Cap26.Cap : List Pt → Prop :=
+fun l =>
+  l.Nodup ∧
+    (∀ p ∈ l, ∀ q ∈ l, p ≠ q → p.1 ≠ q.1 ∧ p.2 ≠ q.2) ∧
+      ∀ p ∈ l, ∀ q ∈ l, ∀ r ∈ l, p ≠ q → p ≠ r → q ≠ r → ¬aligned p q r
+Cap26.permutation_cap_le21 {l : List Pt} (h : Cap l) : l.length ≤ 21
+'Mod26Joint.viaC05' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Cap26.permutation_cap_le21' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+@[reducible] def Cap26.Pt : Type :=
+Fin 26 × Fin 26
+def Cap26.aligned : Cap26.Pt → Cap26.Pt → Cap26.Pt → Prop :=
+fun p q r =>
+  ∃ x y a b,
+    (a.gcd b).gcd 26 = 1 ∧
+      ∀ (u : Cap26.Pt), u = p ∨ u = q ∨ u = r → ∃ t, (x + t * a) % 26 = ↑u.1 ∧ (y + t * b) % 26 = ↑u.2
+def Cap26.Cap : List Cap26.Pt → Prop :=
+fun l =>
+  l.Nodup ∧
+    (∀ p ∈ l, ∀ q ∈ l, p ≠ q → p.1 ≠ q.1 ∧ p.2 ≠ q.2) ∧
+      ∀ p ∈ l, ∀ q ∈ l, ∀ r ∈ l, p ≠ q → p ≠ r → q ≠ r → ¬Cap26.aligned p q r
+Cap26.permutation_cap_le21 {l : List Cap26.Pt} (h : Cap26.Cap l) : l.length ≤ 21
+'Cap26.permutation_cap_le21' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+exit_code=0
